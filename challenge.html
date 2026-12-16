@@ -6,6 +6,16 @@
 <meta name="robots" content="index, follow" />
 <meta name="keywords" content="BRIGHT, Building Damage, Instance Segmentation, Multimodal, Remote Sensing, Challenge, Competition">
 <meta name="description" content="Bright Challenge: Advancing All-Weather Building Damage Mapping to Instance-Level">
+<meta name="theme-color" content="#fbfaf7" />
+<link rel="canonical" href="https://chrx97.com/challenge.html" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="BRIGHT Challenge — Multimodal Building Damage Mapping" />
+<meta property="og:description" content="Bright Challenge: Advancing All-Weather Building Damage Mapping to Instance-Level" />
+<meta property="og:url" content="https://chrx97.com/challenge.html" />
+<meta property="og:image" content="https://chrx97.com/Files/bright_overall_linkedin.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="preload" href="./Files/fonts/homepage-sans.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="./Files/fonts/homepage-serif.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="./Files/style.css" />
 <link rel="shortcut icon" href="./Files/icon.jpg" />
 <title>BRIGHT Challenge — Multimodal Building Damage Mapping</title>
@@ -16,16 +26,16 @@
 <!-- Navbar -->
 <nav class="navbar">
   <div class="navbar-inner">
-    <a href="./index.html" class="navbar-brand">Hongruixuan Chen</a>
+    <a href="./index.html" class="navbar-brand" aria-label="Hongruixuan Chen, home page"><span class="brand-full">Hongruixuan Chen</span><span class="brand-short" aria-hidden="true">H. Chen</span></a>
     <ul class="navbar-links">
       <li><a href="./research.html">Research</a></li>
       <li><a href="https://scholar.google.com/citations?user=XOk4Cf0AAAAJ&hl=en" target="_blank">Publications</a></li>
       <li class="navbar-dropdown">
-        <a href="./challenge.html" class="navbar-dropdown-trigger active">Challenge</a>
-        <div class="navbar-dropdown-menu" role="menu">
-          <a href="./challenge.html" role="menuitem">BRIGHT Challenge</a>
-          <a href="https://www.grss-ieee.org/technical-committees/image-analysis-and-data-fusion/?tab=data-fusion-contest" target="_blank" role="menuitem">IEEE GRSS Data Fusion Contest</a>
-          <a href="https://cliffbb.github.io/OEM-Fewshot-Challenge/" target="_blank" role="menuitem">OpenEarthMap Few-Shot Challenge</a>
+        <a href="./challenge.html" class="navbar-dropdown-trigger active" aria-current="page">Challenge</a>
+        <div class="navbar-dropdown-menu">
+          <a href="./challenge.html">BRIGHT Challenge</a>
+          <a href="https://www.grss-ieee.org/technical-committees/image-analysis-and-data-fusion/?tab=data-fusion-contest" target="_blank">IEEE GRSS Data Fusion Contest</a>
+          <a href="https://cliffbb.github.io/OEM-Fewshot-Challenge/" target="_blank">OpenEarthMap Few-Shot Challenge</a>
         </div>
       </li>
       <li><a href="./Files/CHEN Hongruixuan_CV.pdf" target="_blank">CV</a></li>
@@ -88,7 +98,7 @@
     <h2 class="section-title">Task Description</h2>
 
     <p>Given a pair of pre-disaster optical and post-disaster SAR images, participants must produce an <strong>instance-level building damage map</strong> that:</p>
-    <ul style="font-size:14px; padding-left:20px; line-height:1.85; color:var(--text)">
+    <ul style="font-size:15.5px; padding-left:20px; line-height:1.7; color:var(--text)">
       <li>Detects and delineates each individual building footprint as a distinct instance.</li>
       <li>Assigns each detected building a <strong>damage level</strong> according to the standard classification: <em>Intact</em>, <em>Damage</em>, and <em>Destroyed</em>.</li>
       <li>Works under the <strong>all-weather</strong> constraint: methods should be capable of handling both pre-event optical and post-event SAR inputs.</li>
@@ -132,21 +142,21 @@
     </div>
 
     <p>The BRIGHT dataset covers multiple disaster types (earthquakes, floods, hurricanes, wildfires, etc.) across diverse geographic regions. Each scene provides:</p>
-    <ul style="font-size:14px; padding-left:20px; line-height:1.85; color:var(--text)">
+    <ul style="font-size:15.5px; padding-left:20px; line-height:1.7; color:var(--text)">
       <li><strong>Pre-event optical imagery</strong> (VHR, sub-meter resolution)</li>
       <li><strong>post-event SAR imagery</strong> (co-registered with optical data)</li>
       <li><strong>Instance-level building annotations</strong> with per-instance damage level labels</li>
     </ul>
 
-    <h3 style="font-family:system-ui,-apple-system,sans-serif; font-size:15px; font-weight:600; margin:24px 0 10px; color:var(--text)">Data Splits</h3>
+    <h3 style="font-family:var(--sans); font-size:16.5px; font-weight:650; margin:24px 0 10px; color:var(--text)">Data Splits</h3>
     <div style="overflow-x:auto">
-      <table style="width:100%; border-collapse:collapse; font-size:14px; font-family:system-ui,-apple-system,sans-serif">
+      <table style="width:100%; border-collapse:collapse; font-size:15px; font-variant-numeric:tabular-nums; font-family:var(--sans)">
         <thead>
           <tr style="border-bottom: 2px solid var(--border)">
-            <th style="padding:10px 14px; text-align:left; color:var(--text-muted); font-size:11px; text-transform:uppercase; letter-spacing:0.06em; font-weight:700">Split</th>
-            <th style="padding:10px 14px; text-align:left; color:var(--text-muted); font-size:11px; text-transform:uppercase; letter-spacing:0.06em; font-weight:700">Tiles</th>
-            <th style="padding:10px 14px; text-align:left; color:var(--text-muted); font-size:11px; text-transform:uppercase; letter-spacing:0.06em; font-weight:700">Building Instances</th>
-            <th style="padding:10px 14px; text-align:left; color:var(--text-muted); font-size:11px; text-transform:uppercase; letter-spacing:0.06em; font-weight:700">Labels Provided</th>
+            <th style="padding:10px 14px; text-align:left; color:var(--text-muted); font-size:12px; text-transform:uppercase; letter-spacing:0.06em; font-weight:700">Split</th>
+            <th style="padding:10px 14px; text-align:left; color:var(--text-muted); font-size:12px; text-transform:uppercase; letter-spacing:0.06em; font-weight:700">Tiles</th>
+            <th style="padding:10px 14px; text-align:left; color:var(--text-muted); font-size:12px; text-transform:uppercase; letter-spacing:0.06em; font-weight:700">Building Instances</th>
+            <th style="padding:10px 14px; text-align:left; color:var(--text-muted); font-size:12px; text-transform:uppercase; letter-spacing:0.06em; font-weight:700">Labels Provided</th>
           </tr>
         </thead>
         <tbody>
@@ -195,7 +205,7 @@
   <!-- Important Dates -->
   <section class="section" id="dates">
     <h2 class="section-title">Important Dates</h2>
-    <p style="font-size:13px; color:var(--text-muted); margin-bottom:20px">All deadlines are at <strong>23:55 JST</strong> (UTC+9).</p>
+    <p style="font-size:14.5px; color:var(--text-muted); margin-bottom:20px">All deadlines are at <strong>23:55 JST</strong> (UTC+9).</p>
 
     <ul class="timeline">
       <li class="timeline-item">
@@ -260,7 +270,7 @@
   <!-- Rules -->
   <section class="section">
     <h2 class="section-title">Rules</h2>
-    <ul style="font-size:14px; padding-left:20px; line-height:1.85; color:var(--text)">
+    <ul style="font-size:15.5px; padding-left:20px; line-height:1.7; color:var(--text)">
       <li>Participation is open to individuals and teams worldwide. No registration fee is required.</li>
       <li>Teams may use the BRIGHT training set and any <strong>publicly available</strong> pre-trained models or auxiliary data. <strong>Any additional data used must be declared in the technical report</strong>.</li>
       <li>The <strong>test labels are never released</strong> during the competition period.</li>
@@ -299,21 +309,21 @@
       <div class="stat-card">
         <div class="stat-number" style="color:#b45309">🥇</div>
         <div class="stat-label">1st Place</div>
-        <div style="font-family:system-ui,-apple-system,sans-serif; font-size:13px; font-weight:600; color:var(--text); margin-top:6px">[PRIZE PLACEHOLDER]</div>
+        <div style="font-family:var(--sans); font-size:14.5px; font-weight:600; color:var(--text); margin-top:6px">[PRIZE PLACEHOLDER]</div>
       </div>
       <div class="stat-card">
         <div class="stat-number" style="color:#6b7280">🥈</div>
         <div class="stat-label">2nd Place</div>
-        <div style="font-family:system-ui,-apple-system,sans-serif; font-size:13px; font-weight:600; color:var(--text); margin-top:6px">[PRIZE PLACEHOLDER]</div>
+        <div style="font-family:var(--sans); font-size:14.5px; font-weight:600; color:var(--text); margin-top:6px">[PRIZE PLACEHOLDER]</div>
       </div>
       <div class="stat-card">
         <div class="stat-number" style="color:#92400e">🥉</div>
         <div class="stat-label">3rd Place</div>
-        <div style="font-family:system-ui,-apple-system,sans-serif; font-size:13px; font-weight:600; color:var(--text); margin-top:6px">[PRIZE PLACEHOLDER]</div>
+        <div style="font-family:var(--sans); font-size:14.5px; font-weight:600; color:var(--text); margin-top:6px">[PRIZE PLACEHOLDER]</div>
       </div>
     </div>
 
-    <p style="font-size:14px; color:var(--text-muted)">Top-ranked teams will be invited to present their solutions at <a href="https://sites.google.com/view/monti2026/home" target="_blank">MONTI at CVPR 2026</a> and contribute a competition summary paper with the organizers.</p>
+    <p style="font-size:15px; color:var(--text-muted)">Top-ranked teams will be invited to present their solutions at <a href="https://sites.google.com/view/monti2026/home" target="_blank">MONTI at CVPR 2026</a> and contribute a competition summary paper with the organizers.</p>
   </section>
 
   <!-- Organizers -->
@@ -323,55 +333,55 @@
     <div class="organizer-grid">
 
       <div class="organizer-card">
-        <img class="organizer-avatar" src="./Files/CHRX_2021.jpg" alt="Hongruixuan Chen" />
+        <img class="organizer-avatar" src="./Files/thumbs/CHRX_2021-296.webp" width="64" height="64" alt="Hongruixuan Chen" loading="lazy" decoding="async" />
         <p class="organizer-name"><a href="./index.html" style="color:var(--text)">Hongruixuan Chen</a></p>
-        <p class="organizer-affil">RIKEN AIP & The University of Tokyo</p>
+        <p class="organizer-affil">RIKEN AIP &amp; The University of Tokyo</p>
       </div>
 
       <div class="organizer-card">
-        <img class="organizer-avatar" src="./Files/SJ.jpg" alt="Jian Song" />
+        <img class="organizer-avatar" src="./Files/thumbs/SJ-192.webp" width="64" height="64" alt="Jian Song" loading="lazy" decoding="async" />
         <p class="organizer-name"><a href="https://jtrneo.github.io/" target="_blank" style="color:var(--text)">Jian Song</a></p>
         <p class="organizer-affil">RIKEN AIP</p>
       </div>
         
       <div class="organizer-card">
-        <img class="organizer-avatar" src="./Files/WJJ.jpg" alt="Junjue Wang" />
+        <img class="organizer-avatar" src="./Files/thumbs/WJJ-192.webp" width="64" height="64" alt="Junjue Wang" loading="lazy" decoding="async" />
         <p class="organizer-name"><a href="https://junjuewang.top/" target="_blank" style="color:var(--text)">Junjue Wang</a></p>
         <p class="organizer-affil">The University of Tokyo</p>
       </div>
 
       <div class="organizer-card">
-        <img class="organizer-avatar" src="./Files/XWH.jpg" alt="Weihao Xuan" />
+        <img class="organizer-avatar" src="./Files/thumbs/XWH-192.webp" width="64" height="64" alt="Weihao Xuan" loading="lazy" decoding="async" />
         <p class="organizer-name"><a href="https://weihaoxuan.com/" target="_blank" style="color:var(--text)">Weihao Xuan</a></p>
-        <p class="organizer-affil">The University of Tokyo & RIKEN AIP</p>
+        <p class="organizer-affil">The University of Tokyo &amp; RIKEN AIP</p>
       </div>
       
       <div class="organizer-card">
-        <img class="organizer-avatar" src="./Files/Hamish_Mitchell.jpg" alt="Hamish Mitchell" />
+        <img class="organizer-avatar" src="./Files/thumbs/Hamish_Mitchell-192.webp" width="64" height="64" alt="Hamish Mitchell" loading="lazy" decoding="async" />
         <p class="organizer-name"><a href="https://scholar.google.com/citations?user=TXmRX3UAAAAJ&hl=en" target="_blank" style="color:var(--text)">Hamish Mitchell</a></p>
         <p class="organizer-affil">MIT</p>
       </div>
 
       <div class="organizer-card">
-        <img class="organizer-avatar" src="./Files/Gregory_Angelides.jpg" alt="Gregory_Angelides" />
+        <img class="organizer-avatar" src="./Files/thumbs/Gregory_Angelides-192.webp" width="64" height="64" alt="Gregory Angelides" loading="lazy" decoding="async" />
         <p class="organizer-name"><a href="https://ilp.mit.edu/node/52295" target="_blank" style="color:var(--text)">Gregory Angelides</a></p>
         <p class="organizer-affil">MIT Lincoln Laboratory</p>
       </div>
 
       <div class="organizer-card">
-        <img class="organizer-avatar" src="./Files/Miriam_Cha.jpg" alt="Miriam Cha" />
+        <img class="organizer-avatar" src="./Files/thumbs/Miriam_Cha-192.webp" width="64" height="64" alt="Miriam Cha" loading="lazy" decoding="async" />
         <p class="organizer-name"><a href="https://www.miriamcha.com/" target="_blank" style="color:var(--text)">Miriam Cha</a></p>
         <p class="organizer-affil">MIT Lincoln Laboratory</p>
       </div>
 
       <div class="organizer-card">
-        <img class="organizer-avatar" src="./Files/CBB.jpg" alt="Clifford Broni-Bediako" />
+        <img class="organizer-avatar" src="./Files/thumbs/CBB-192.webp" width="64" height="64" alt="Clifford Broni-Bediako" loading="lazy" decoding="async" />
         <p class="organizer-name"><a href="https://scholar.google.com/citations?user=Ng45cnYAAAAJ&hl=en" target="_blank" style="color:var(--text)">Clifford Broni-Bediako</a></p>
         <p class="organizer-affil">RIKEN AIP</p>
       </div>
 
       <div class="organizer-card">
-        <img class="organizer-avatar" src="./Files/XJS.jpg" alt="Junshi Xia" />
+        <img class="organizer-avatar" src="./Files/thumbs/XJS-192.webp" width="64" height="64" alt="Junshi Xia" loading="lazy" decoding="async" />
         <p class="organizer-name"><a href="https://scholar.google.com/citations?user=n1aKdTkAAAAJ&hl=en" target="_blank" style="color:var(--text)">Junshi Xia</a></p>
         <p class="organizer-affil">RIKEN AIP</p>
       </div>
@@ -383,14 +393,14 @@
       </div> -->
 
       <div class="organizer-card">
-        <img class="organizer-avatar" src="./Files/NY.webp" alt="Naoto Yokoya" />
+        <img class="organizer-avatar" src="./Files/NY.webp" width="64" height="64" alt="Naoto Yokoya" loading="lazy" decoding="async" />
         <p class="organizer-name"><a href="https://naotoyokoya.com/" target="_blank" style="color:var(--text)">Naoto Yokoya</a></p>
-        <p class="organizer-affil">The University of Tokyo & RIKEN AIP</p>
+        <p class="organizer-affil">The University of Tokyo &amp; RIKEN AIP</p>
       </div>
 
     </div>
 
-    <p style="font-size:14px; color:var(--text-muted); margin-top:24px">
+    <p style="font-size:15px; color:var(--text-muted); margin-top:24px">
       For inquiries, please contact: <a href="mailto:Qschrx@gmail.com">Qschrx@gmail.com</a>
     </p>
   </section>
@@ -398,7 +408,7 @@
   <!-- Reference -->
   <section class="section">
     <h2 class="section-title">Citation</h2>
-    <p style="font-size:14px; color:var(--text-muted)">If you use the BRIGHT dataset or this challenge in your research, please kindly cite:</p>
+    <p style="font-size:15px; color:var(--text-muted)">If you use the BRIGHT dataset or this challenge in your research, please kindly cite:</p>
     <div style="background:var(--surface-2); border:1px solid var(--border); border-radius:var(--radius); padding:16px 18px; font-family:'Courier New', Courier, monospace; font-size:12.5px; line-height:1.7; color:var(--text); overflow-x:auto; white-space:pre">@article{chen2025bright,
   title   = {\textsc{Bright}: A globally distributed multimodal building damage assessment dataset with very-high-resolution for all-weather disaster response},
   author  = {Chen, Hongruixuan and Song, Jian and Dietrich, Oliver and Broni-Bediako, Clifford and Xuan, Weikang and Wang, Junjue and Shao, Xuanlong and Wei, Yinhe and Xia, Junshi and Lan, Cuiling and Schindler, Konrad and Yokoya, Naoto},
@@ -412,25 +422,41 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <p>BRIGHT Challenge &nbsp;·&nbsp; Hongruixuan Chen, The University of Tokyo</p>
+    <p>BRIGHT Challenge &nbsp;·&nbsp; Hongruixuan Chen, RIKEN AIP &amp; The University of Tokyo</p>
   </footer>
 
 </div>
 
 <!-- Back to top -->
-<div id="back_top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
-  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
-</div>
+<button id="back_top" type="button" aria-label="Back to top" title="Back to top">
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
 
 <script>
-var btn = document.getElementById('back_top');
-window.addEventListener('scroll', function() {
-  if ((document.documentElement.scrollTop || document.body.scrollTop) > 400) {
-    btn.style.display = 'flex';
-  } else {
-    btn.style.display = 'none';
+(function() {
+  /* Back to top */
+  var btn = document.getElementById('back_top');
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function onScroll() {
+    btn.classList.toggle('is-visible', (window.pageYOffset || document.documentElement.scrollTop) > 400);
   }
-});
+  window.addEventListener('scroll', onScroll, { passive: true });
+  btn.addEventListener('click', function() {
+    window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
+  });
+  onScroll();
+
+  /* Closed sections are opened for printing, so that a printed copy is complete, and closed again afterwards. */
+  var opened = [];
+  window.addEventListener('beforeprint', function() {
+    opened = Array.prototype.filter.call(document.querySelectorAll('details'), function(d) { return !d.open; });
+    opened.forEach(function(d) { d.open = true; });
+  });
+  window.addEventListener('afterprint', function() {
+    opened.forEach(function(d) { d.open = false; });
+    opened = [];
+  });
+})();
 </script>
 
 </body>

@@ -4,6 +4,17 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="robots" content="index, follow" />
+<meta name="description" content="Research directions and publications of Hongruixuan Chen: interpreting multi-sensor Earth observation data, EO-specialised architectures, training under limited annotation, and foundation models for geoscience." />
+<meta name="theme-color" content="#fbfaf7" />
+<link rel="canonical" href="https://chrx97.com/research.html" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Research - Hongruixuan Chen" />
+<meta property="og:description" content="Research directions and publications of Hongruixuan Chen: interpreting multi-sensor Earth observation data, EO-specialised architectures, training under limited annotation, and foundation models for geoscience." />
+<meta property="og:url" content="https://chrx97.com/research.html" />
+<meta property="og:image" content="https://chrx97.com/Files/CHRX_2021.jpg" />
+<meta name="twitter:card" content="summary" />
+<link rel="preload" href="./Files/fonts/homepage-sans.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="./Files/fonts/homepage-serif.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="./Files/style.css" />
 <link rel="shortcut icon" href="./Files/icon.jpg" />
 <title>Research - Hongruixuan Chen</title>
@@ -14,16 +25,16 @@
 <!-- Navbar -->
 <nav class="navbar">
   <div class="navbar-inner">
-    <a href="./index.html" class="navbar-brand">Hongruixuan Chen</a>
+    <a href="./index.html" class="navbar-brand" aria-label="Hongruixuan Chen, home page"><span class="brand-full">Hongruixuan Chen</span><span class="brand-short" aria-hidden="true">H. Chen</span></a>
     <ul class="navbar-links">
-      <li><a href="./research.html" class="active">Research</a></li>
+      <li><a href="./research.html" class="active" aria-current="page">Research</a></li>
       <li><a href="https://scholar.google.com/citations?user=XOk4Cf0AAAAJ&hl=en" target="_blank">Publications</a></li>
       <li class="navbar-dropdown">
         <a href="./challenge.html" class="navbar-dropdown-trigger">Challenge</a>
-        <div class="navbar-dropdown-menu" role="menu">
-          <a href="./challenge.html" role="menuitem">BRIGHT Challenge</a>
-          <a href="https://www.grss-ieee.org/technical-committees/image-analysis-and-data-fusion/?tab=data-fusion-contest" target="_blank" role="menuitem">IEEE GRSS Data Fusion Contest</a>
-          <a href="https://cliffbb.github.io/OEM-Fewshot-Challenge/" target="_blank" role="menuitem">OpenEarthMap Few-Shot Challenge</a>
+        <div class="navbar-dropdown-menu">
+          <a href="./challenge.html">BRIGHT Challenge</a>
+          <a href="https://www.grss-ieee.org/technical-committees/image-analysis-and-data-fusion/?tab=data-fusion-contest" target="_blank">IEEE GRSS Data Fusion Contest</a>
+          <a href="https://cliffbb.github.io/OEM-Fewshot-Challenge/" target="_blank">OpenEarthMap Few-Shot Challenge</a>
         </div>
       </li>
       <li><a href="./Files/CHEN Hongruixuan_CV.pdf" target="_blank">CV</a></li>
@@ -37,13 +48,13 @@
   <div class="page-header">
     <h1>Research</h1>
     <p>
-      My research uses machine learning and computer vision for Earth observation. The work groups into four directions: interpreting multi-sensor EO data, designing EO-specialised architectures, training under limited annotation, and extending EO capabilities with foundation models. The interest started during a year as a trainee at the UN Satellite Centre (UNOSAT) and now spans disaster response, urban planning, land-cover mapping, and environmental monitoring.
+      My research is about teaching machines to understand a changing Earth from space. The work groups into four directions: interpreting multi-sensor EO data, designing EO-specialised architectures, training under limited annotation, and extending EO capabilities with foundation models while testing how far they can be trusted. The interest started during a year as a trainee at the UN Satellite Centre (UNOSAT) and now spans disaster response, urban planning, land-cover mapping, and environmental monitoring.
     </p>
   </div>
 
   <!-- Pillar nav: compact buttons + preview strip -->
   <div class="pillar-nav">
-    <div class="pillar-row" role="tablist" aria-label="Research pillars">
+    <div class="pillar-row" role="group" aria-label="Filter publications by research direction">
       <button class="pillar-btn pillar-btn-all" data-pillar="all" aria-pressed="true">All</button>
       <button class="pillar-btn" data-pillar="p1" aria-pressed="false">
         <span class="pillar-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="6" height="6" rx="0.5"/><rect x="3" y="10" width="4" height="4" rx="0.5"/><rect x="17" y="10" width="4" height="4" rx="0.5"/><line x1="7" y1="12" x2="9" y2="12"/><line x1="15" y1="12" x2="17" y2="12"/><line x1="12" y1="15" x2="12" y2="20"/><circle cx="12" cy="20.7" r="1" fill="currentColor" stroke="none"/></svg></span>
@@ -79,15 +90,92 @@
       </div>
       <div class="preview-pane" data-pane="pf" hidden>
         <h3 class="preview-title" data-pillar-mark="pf">Foundation models for geoscience</h3>
-        <p class="preview-text">A more recent thread looks at foundation models and vision-language systems for geoscience, and whether they can move EO from producing maps to supporting higher-level reasoning across domains such as land-cover mapping, urban planning, disaster response, and environmental monitoring.</p>
+        <p class="preview-text">A more recent thread looks at foundation models and vision-language systems for geoscience, and whether they can move EO from producing maps to supporting higher-level reasoning across domains such as land-cover mapping, urban planning, disaster response, and environmental monitoring. It also asks how far such models can be trusted when decisions depend on them.</p>
       </div>
     </div>
   </div>
 
   <!-- Publication list -->
-  <div class="pub-list" id="pub-list">
+  <div id="pub-list">
 
-    <!-- ============== 2026 ============== -->
+    <section class="year-group">
+      <h2 class="year-label">2027</h2>
+      <div class="year-items">
+
+    <div class="pub-card" data-pillars="p1 p3">
+      <div class="pub-body">
+        <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S092427162600609X" target="_blank">Multi-modal building change detection for large-scale small changes: Benchmark and baseline</a></p>
+        <p class="pub-authors">Y. Wang, W. Lu, Z. You, K. Chen, T. Liu, K. Li, <strong>H. Chen</strong>, Q. Shu, F. Sang, S. Chen</p>
+        <p class="pub-venue">ISPRS Journal of Photogrammetry and Remote Sensing, 2027</p>
+        <div class="pub-badges"><span class="pillar-badge" data-pillar="p1">data</span><span class="pillar-badge" data-pillar="p3">labels</span></div>
+        <div class="pub-links">
+          <a class="pub-link" href="https://www.sciencedirect.com/science/article/pii/S092427162600609X" target="_blank">Paper</a>
+          <a class="pub-link" href="https://github.com/AeroVILab-AHU/LSMD" target="_blank">Code</a>
+          <a class="pub-link" href="https://github.com/AeroVILab-AHU/LSMD" target="_blank">Data</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-card" data-pillars="p2 p3">
+      <div class="pub-body">
+        <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0924271626005113" target="_blank">Hyperspectral video object tracking: A review and benchmark</a></p>
+        <p class="pub-authors">Y. Chen, Q. Yuan, N. Yokoya, J. Wang, W. Xuan, <strong>H. Chen</strong>, Z. Zheng, Z. Li, Y. Tang, J. Zhou, L. Zhang</p>
+        <p class="pub-venue">ISPRS Journal of Photogrammetry and Remote Sensing, 2027</p>
+        <div class="pub-badges"><span class="pillar-badge" data-pillar="p2">architecture</span><span class="pillar-badge" data-pillar="p3">labels</span></div>
+        <div class="pub-links">
+          <a class="pub-link" href="https://www.sciencedirect.com/science/article/pii/S0924271626005113" target="_blank">Paper</a>
+          <a class="pub-link" href="https://github.com/YZCU/HVOT" target="_blank">Code</a>
+          <a class="pub-link" href="https://github.com/YZCU/HVOT" target="_blank">Data</a>
+        </div>
+      </div>
+    </div>
+
+      </div>
+    </section>
+
+    <section class="year-group">
+      <h2 class="year-label">2026</h2>
+      <div class="year-items">
+
+    <div class="pub-card" data-pillars="p1 p3">
+      <div class="pub-body">
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/11820738" target="_blank">Advancing all-weather building damage mapping to the instance level: Outcomes and insights from the 2026 BRIGHT Challenge</a></p>
+        <p class="pub-authors"><strong>H. Chen</strong>, H. Huang, H. Wang, J. Song, J. Wang, W. Xuan, H. Mitchell, J. Li, W. He, L. Zhang, Z. Wang, C. Zhong, J. Zhao, L. Hu, T. Hu, H. Zhang, G. Angelides, M. Cha, C. Broni-Bediako, J. Xia, T. Perron, N. Yokoya</p>
+        <p class="pub-venue">IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (<strong>JSTARS</strong>), 2026</p>
+        <div class="pub-badges"><span class="pillar-badge" data-pillar="p1">data</span><span class="pillar-badge" data-pillar="p3">labels</span></div>
+        <div class="pub-links">
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/11820738" target="_blank">Paper</a>
+          <a class="pub-link" href="https://github.com/ChenHongruixuan/BRIGHT/blob/master/cvprw26/README.md#-winning-solutions" target="_blank">Code</a>
+          <a class="pub-link" href="https://github.com/ChenHongruixuan/BRIGHT/blob/master/cvprw26/README.md#-winning-solutions" target="_blank">Data</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-card" data-pillars="p1 pf">
+      <div class="pub-body">
+        <p class="pub-title"><a href="https://arxiv.org/abs/2605.11633" target="_blank">Can LLM agents respond to disasters? Benchmarking heterogeneous geospatial reasoning in emergency operations</a></p>
+        <p class="pub-authors">J. Wang, W. Xuan, H. Qi, P. Dai, K. Liu, <strong>H. Chen</strong>, Z. Zheng, J. Xia, S. Ermon, N. Yokoya</p>
+        <p class="pub-venue">Annual Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>), 2026</p>
+        <div class="pub-badges"><span class="badge badge-hot">Oral</span><span class="pillar-badge" data-pillar="p1">data</span><span class="pillar-badge" data-pillar="pf">foundation</span></div>
+        <div class="pub-links">
+          <a class="pub-link" href="https://arxiv.org/abs/2605.11633" target="_blank">Paper</a>
+          <a class="pub-link" href="https://github.com/Junjue-Wang/DORA" target="_blank">Code</a>
+          <a class="pub-link" href="https://github.com/Junjue-Wang/DORA" target="_blank">Dataset</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-card" data-pillars="p3">
+      <div class="pub-body">
+        <p class="pub-title"><a href="https://arxiv.org/abs/2605.05616" target="_blank">RAM-H1200: A unified evaluation and dataset on hand radiographs for rheumatoid arthritis</a></p>
+        <p class="pub-authors">S. Yang, H. Wang, Y. Fu, J. Peng, L. Fan, <strong>H. Chen</strong>, J. Song, M. Ikebe, S. Takamaeda-Yamazaki, M. Okutomi, T. Kamishima, Y. Ou</p>
+        <p class="pub-venue">Annual Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>), 2026</p>
+        <div class="pub-badges"><span class="pillar-badge" data-pillar="p3">labels</span></div>
+        <div class="pub-links">
+          <a class="pub-link" href="https://arxiv.org/abs/2605.05616" target="_blank">Paper</a>
+        </div>
+      </div>
+    </div>
 
     <div class="pub-card" data-pillars="p1 p2">
       <div class="pub-body">
@@ -155,12 +243,12 @@
 
     <div class="pub-card" data-pillars="p2 p3">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0924271625004678" target="_blank">Enhancing monocular height estimation via sparse LiDAR-guided correction</a></p>
+        <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0924271625004885" target="_blank">Enhancing monocular height estimation via sparse LiDAR-guided correction</a></p>
         <p class="pub-authors">J. Song, <strong>H. Chen</strong>, N. Yokoya</p>
         <p class="pub-venue">ISPRS Journal of Photogrammetry and Remote Sensing, 2026</p>
         <div class="pub-badges"><span class="pillar-badge" data-pillar="p2">architecture</span><span class="pillar-badge" data-pillar="p3">labels</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://www.sciencedirect.com/science/article/pii/S0924271625004678" target="_blank">Paper</a>
+          <a class="pub-link" href="https://www.sciencedirect.com/science/article/pii/S0924271625004885" target="_blank">Paper</a>
         </div>
       </div>
     </div>
@@ -180,12 +268,24 @@
 
     <div class="pub-card" data-pillars="pf">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://linkinghub.elsevier.com/retrieve/pii/S1569843226000415" target="_blank">CityVLM: Towards sustainable urban development via multi-view coordinated vision-language model</a></p>
+        <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0924271625004678" target="_blank">CityVLM: Towards sustainable urban development via multi-view coordinated vision-language model</a></p>
         <p class="pub-authors">J. Wang, W. Xuan, H. Qi, Z. Chen, <strong>H. Chen</strong>, Z. Zheng, J. Xia, Y. Zhong, N. Yokoya</p>
         <p class="pub-venue">ISPRS Journal of Photogrammetry and Remote Sensing, 2026</p>
         <div class="pub-badges"><span class="pillar-badge" data-pillar="pf">foundation</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://linkinghub.elsevier.com/retrieve/pii/S1569843226000415" target="_blank">Paper</a>
+          <a class="pub-link" href="https://www.sciencedirect.com/science/article/pii/S0924271625004678" target="_blank">Paper</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-card" data-pillars="p2">
+      <div class="pub-body">
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/11609306" target="_blank">CoralSMIA: Physically-grounded scattering modeling and illumination adaptation for generalized underwater coral segmentation</a></p>
+        <p class="pub-authors">F. Zhao, F. Xue, J. Wang, J. Yi, D. Zhang, Y. Liu, X. Shao, Y. Chen, J. Song, N. Li, J. Chen, H. Wu, N. Xu, <strong>H. Chen</strong>, P. Ren</p>
+        <p class="pub-venue">IEEE Transactions on Geoscience and Remote Sensing (<strong>TGRS</strong>), 2026</p>
+        <div class="pub-badges"><span class="pillar-badge" data-pillar="p2">architecture</span></div>
+        <div class="pub-links">
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/11609306" target="_blank">Paper</a>
         </div>
       </div>
     </div>
@@ -204,35 +304,64 @@
 
     <div class="pub-card" data-pillars="p3 pf">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/11140807" target="_blank">SARLANG-1M: A benchmark for vision-language modeling in SAR image understanding</a></p>
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/11341914" target="_blank">SARLANG-1M: A benchmark for vision-language modeling in SAR image understanding</a></p>
         <p class="pub-authors">Y. Wei, A. Xiao, Y. Ren, Y. Zhu, <strong>H. Chen</strong>, J. Xia, N. Yokoya</p>
         <p class="pub-venue">IEEE Transactions on Geoscience and Remote Sensing (<strong>TGRS</strong>), 2026</p>
         <div class="pub-badges"><span class="pillar-badge" data-pillar="p3">labels</span><span class="pillar-badge" data-pillar="pf">foundation</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://ieeexplore.ieee.org/document/11140807" target="_blank">Paper</a>
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/11341914" target="_blank">Paper</a>
           <a class="pub-link" href="https://huggingface.co/datasets/Yongxiang/SARLANG-1M" target="_blank">Dataset</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pub-card" data-pillars="p1 p3">
+      <div class="pub-body">
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/11536770" target="_blank">All-weather land cover and building damage mapping: Outcome of the 2025 IEEE GRSS Data Fusion Contest</a></p>
+        <p class="pub-authors">W. Liu, Z. Wang, X. Guo, P. Duan, X. Kang, S. Li, Z. Wang, J. Hu, Y. Guo, J. Li, H. Huang, Y. Sheng, Y. Guo, W. He, X. Zeng, Y. Qu, C. Persello, U. Verma, S. Prasad, G. Vivone, <strong>H. Chen</strong>, J. Xia, J. Song, C. Broni-Bediako, K. Kurihara, O. Dietrich, K. Schindler, N. Yokoya</p>
+        <p class="pub-venue">IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (<strong>JSTARS</strong>), 2026</p>
+        <div class="pub-badges"><span class="pillar-badge" data-pillar="p1">data</span><span class="pillar-badge" data-pillar="p3">labels</span></div>
+        <div class="pub-links">
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/11536770" target="_blank">Paper</a>
         </div>
       </div>
     </div>
 
     <div class="pub-card" data-pillars="pf">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0025326X25011890" target="_blank">Multi-label classification for multi-temporal, multi-spatial coral reef condition monitoring using vision foundation model with adapter learning</a></p>
+        <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0025326X25015309" target="_blank">Multi-label classification for multi-temporal, multi-spatial coral reef condition monitoring using vision foundation model with adapter learning</a></p>
         <p class="pub-authors">X. Shao*, <strong>H. Chen</strong>*, F. Zhao, K. Magson, J. Chen, P. Li, J. Wang, J. Sasaki</p>
         <p class="pub-venue">Marine Pollution Bulletin, 2026</p>
         <div class="pub-badges"><span class="pillar-badge" data-pillar="pf">foundation</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://www.sciencedirect.com/science/article/pii/S0025326X25011890" target="_blank">Paper</a>
+          <a class="pub-link" href="https://www.sciencedirect.com/science/article/pii/S0025326X25015309" target="_blank">Paper</a>
         </div>
       </div>
     </div>
 
-<!-- ============== 2025 ============== -->
+    <div class="pub-card" data-pillars="p1">
+      <div class="pub-body">
+        <p class="pub-title"><a href="https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780443291524000155" target="_blank">Applications in disaster monitoring: From cross-modal 2D mapping to 3D disaster scene understanding</a></p>
+        <p class="pub-authors"><strong>H. Chen</strong>, J. Song, J. Xia, N. Yokoya</p>
+        <p class="pub-venue">Multimodal Remote Sensing Fusion and Classification: Algorithms and Applications, Elsevier, 2026</p>
+        <div class="pub-badges"><span class="badge">Book Chapter</span><span class="pillar-badge" data-pillar="p1">data</span></div>
+        <div class="pub-links">
+          <a class="pub-link" href="https://www.sciencedirect.com/science/chapter/edited-volume/abs/pii/B9780443291524000155" target="_blank">Chapter</a>
+        </div>
+      </div>
+    </div>
+
+      </div>
+    </section>
+
+    <section class="year-group">
+      <h2 class="year-label">2025</h2>
+      <div class="year-items">
 
     <div class="pub-card" data-pillars="p1 p3">
       <div class="pub-body">
         <p class="pub-title"><a href="https://essd.copernicus.org/articles/17/6217/2025/essd-17-6217-2025.html" target="_blank">BRIGHT: A globally distributed multimodal building damage assessment dataset with very-high-resolution for all-weather disaster response</a></p>
-        <p class="pub-authors"><strong>H. Chen</strong>, J. Song, O. Dietrich, C. W. Xuan, J. Wang, X. Shao, Y. Wei, J. Xia, C. Lan, K. Schindler, N. Yokoya</p>
+        <p class="pub-authors"><strong>H. Chen</strong>, J. Song, O. Dietrich, C. Broni-Bediako, W. Xuan, J. Wang, X. Shao, Y. Wei, J. Xia, C. Lan, K. Schindler, N. Yokoya</p>
         <p class="pub-venue">Earth System Science Data (<strong>ESSD</strong>), 2025</p>
         <div class="pub-badges"><span class="badge badge-hot">ESI Hot Paper</span><span class="badge">ESI Highly Cited</span><span class="badge">DFC 2025</span><span class="pillar-badge" data-pillar="p1">data</span><span class="pillar-badge" data-pillar="p3">labels</span></div>
         <div class="pub-links">
@@ -260,24 +389,24 @@
 
     <div class="pub-card" data-pillars="p3">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://www.grss-ieee.org/technical-committees/image-analysis-and-data-fusion/?tab=data-fusion-contest" target="_blank">Report on the 2025 IEEE GRSS Data Fusion Contest: All-weather land cover and building damage mapping</a></p>
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/11303000" target="_blank">Report on the 2025 IEEE GRSS Data Fusion Contest: All-weather land cover and building damage mapping</a></p>
         <p class="pub-authors">C. Persello, S. Prasad, U. Verma, G. Vivone, <strong>H. Chen</strong>, J. Xia, J. Song, C. Broni-Bediako, O. Dietrich, K. Schindler, N. Yokoya</p>
         <p class="pub-venue">IEEE Geoscience and Remote Sensing Magazine (<strong>GRSM</strong>), 2025</p>
         <div class="pub-badges"><span class="badge">Contest Report</span><span class="pillar-badge" data-pillar="p3">labels</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://www.grss-ieee.org/technical-committees/image-analysis-and-data-fusion/?tab=data-fusion-contest" target="_blank">Paper</a>
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/11303000" target="_blank">Paper</a>
         </div>
       </div>
     </div>
 
     <div class="pub-card" data-pillars="p3">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/11200000" target="_blank">Advancing weakly-supervised change detection in satellite images via adversarial class prompting</a></p>
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/11217335" target="_blank">Advancing weakly-supervised change detection in satellite images via adversarial class prompting</a></p>
         <p class="pub-authors">Z. Zhao, C. Wu, D. Wang, <strong>H. Chen</strong>, C. Chen, Z. Zheng, B. Du, L. Zhang</p>
         <p class="pub-venue">IEEE Transactions on Image Processing (<strong>TIP</strong>), 2025</p>
         <div class="pub-badges"><span class="pillar-badge" data-pillar="p3">labels</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://ieeexplore.ieee.org/document/11200000" target="_blank">Paper</a>
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/11217335" target="_blank">Paper</a>
         </div>
       </div>
     </div>
@@ -296,48 +425,48 @@
 
     <div class="pub-card" data-pillars="p3">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://www.grss-ieee.org/technical-committees/image-analysis-and-data-fusion/?tab=data-fusion-contest" target="_blank">2025 IEEE GRSS Data Fusion Contest: All-weather land cover and building damage mapping</a></p>
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/11142517" target="_blank">2025 IEEE GRSS Data Fusion Contest: All-weather land cover and building damage mapping</a></p>
         <p class="pub-authors">C. Persello, S. Prasad, U. Verma, G. Vivone, <strong>H. Chen</strong>, J. Xia, J. Song, C. Broni-Bediako, O. Dietrich, K. Schindler, N. Yokoya</p>
         <p class="pub-venue">IEEE Geoscience and Remote Sensing Magazine (<strong>GRSM</strong>), 2025</p>
         <div class="pub-badges"><span class="badge">Contest</span><span class="pillar-badge" data-pillar="p3">labels</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://www.grss-ieee.org/technical-committees/image-analysis-and-data-fusion/?tab=data-fusion-contest" target="_blank">Paper</a>
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/11142517" target="_blank">Paper</a>
         </div>
       </div>
     </div>
 
     <div class="pub-card" data-pillars="p3">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/abs/pii/S0924271625004885" target="_blank">A survey of sample-efficient deep learning for change detection in remote sensing: Tasks, strategies, and challenges</a></p>
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10884556" target="_blank">A survey of sample-efficient deep learning for change detection in remote sensing: Tasks, strategies, and challenges</a></p>
         <p class="pub-authors">L. Ding, D. Hong, M. Zhao, <strong>H. Chen</strong>, C. Li, J. Deng, N. Yokoya, L. Bruzzone, J. Chanussot</p>
         <p class="pub-venue">IEEE Geoscience and Remote Sensing Magazine (<strong>GRSM</strong>), 2025</p>
         <div class="pub-badges"><span class="badge">ESI Highly Cited</span><span class="pillar-badge" data-pillar="p3">labels</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://www.sciencedirect.com/science/article/abs/pii/S0924271625004885" target="_blank">Paper</a>
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/10884556" target="_blank">Paper</a>
         </div>
       </div>
     </div>
 
     <div class="pub-card" data-pillars="p3">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0924271625000176" target="_blank">Plug-and-play DiSep: Separating dense instances for scene-to-pixel weakly-supervised change detection in high-resolution remote sensing images</a></p>
+        <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0924271625000073" target="_blank">Plug-and-play DiSep: Separating dense instances for scene-to-pixel weakly-supervised change detection in high-resolution remote sensing images</a></p>
         <p class="pub-authors">Z. Zhao, C. Wu, L. Ru, D. Wang, <strong>H. Chen</strong>, C. Chen</p>
         <p class="pub-venue">ISPRS Journal of Photogrammetry and Remote Sensing, 2025</p>
         <div class="pub-badges"><span class="pillar-badge" data-pillar="p3">labels</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://www.sciencedirect.com/science/article/pii/S0924271625000176" target="_blank">Paper</a>
+          <a class="pub-link" href="https://www.sciencedirect.com/science/article/pii/S0924271625000073" target="_blank">Paper</a>
         </div>
       </div>
     </div>
 
     <div class="pub-card" data-pillars="p2 pf">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10982376" target="_blank">HyperSIGMA: Hyperspectral intelligence comprehension foundation model</a></p>
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10949864" target="_blank">HyperSIGMA: Hyperspectral intelligence comprehension foundation model</a></p>
         <p class="pub-authors">D. Wang, M. Hu, Y. Jin, Y. Miao, J. Yang, Y. Xu, X. Qin, J. Ma, L. Sun, C. Li, C. Fu, <strong>H. Chen</strong>, C. Han, N. Yokoya, J. Zhang, M. Xu, L. Liu, L. Zhang, C. Wu, B. Du, D. Tao, L. Zhang</p>
         <p class="pub-venue">IEEE Transactions on Pattern Analysis and Machine Intelligence (<strong>TPAMI</strong>), 2025</p>
         <div class="pub-badges"><span class="badge badge-hot">ESI Hot Paper</span><span class="badge">ESI Highly Cited</span><span class="pillar-badge" data-pillar="p2">architecture</span><span class="pillar-badge" data-pillar="pf">foundation</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://ieeexplore.ieee.org/document/10982376" target="_blank">Paper</a>
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/10949864" target="_blank">Paper</a>
           <a class="pub-link" href="https://github.com/WHU-Sigma/HyperSIGMA" target="_blank">Code</a>
         </div>
       </div>
@@ -345,19 +474,24 @@
 
     <div class="pub-card" data-pillars="p3 pf">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://github.com/Junjue-Wang/DisasterM3" target="_blank">DisasterM3: A remote sensing vision-language dataset for disaster damage assessment and response</a></p>
+        <p class="pub-title"><a href="https://arxiv.org/abs/2505.21089" target="_blank">DisasterM3: A remote sensing vision-language dataset for disaster damage assessment and response</a></p>
         <p class="pub-authors">J. Wang, W. Xuan, H. Qi, Z. Liu, K. Liu, Y. Wu, <strong>H. Chen</strong>, J. Song, J. Xia, Z. Zheng, N. Yokoya</p>
         <p class="pub-venue">Annual Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>), 2025</p>
         <div class="pub-badges"><span class="pillar-badge" data-pillar="p3">labels</span><span class="pillar-badge" data-pillar="pf">foundation</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://github.com/Junjue-Wang/DisasterM3" target="_blank">Paper</a>
+          <a class="pub-link" href="https://arxiv.org/abs/2505.21089" target="_blank">Paper</a>
           <a class="pub-link" href="https://github.com/Junjue-Wang/DisasterM3" target="_blank">Code</a>
           <a class="pub-link" href="https://github.com/Junjue-Wang/DisasterM3" target="_blank">Dataset</a>
         </div>
       </div>
     </div>
 
-    <!-- ============== 2024 ============== -->
+      </div>
+    </section>
+
+    <section class="year-group">
+      <h2 class="year-label">2024</h2>
+      <div class="year-items">
 
     <div class="pub-card" data-pillars="p2">
       <div class="pub-body">
@@ -388,36 +522,36 @@
 
     <div class="pub-card" data-pillars="p2">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10791930" target="_blank">UNet-like remote sensing change detection: A review of current models and research directions</a></p>
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10616141" target="_blank">UNet-like remote sensing change detection: A review of current models and research directions</a></p>
         <p class="pub-authors">C. Wu, L. Zhang, B. Du, <strong>H. Chen</strong>, J. Wang, H. Zhong</p>
         <p class="pub-venue">IEEE Geoscience and Remote Sensing Magazine (<strong>GRSM</strong>), 2024</p>
         <div class="pub-badges"><span class="pillar-badge" data-pillar="p2">architecture</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://ieeexplore.ieee.org/document/10791930" target="_blank">Paper</a>
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/10616141" target="_blank">Paper</a>
         </div>
       </div>
     </div>
 
     <div class="pub-card" data-pillars="p3">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10437893" target="_blank">C2F-SemiCD: A coarse-to-fine semi-supervised change detection method based on consistency regularization in high-resolution remote sensing images</a></p>
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10445496" target="_blank">C2F-SemiCD: A coarse-to-fine semi-supervised change detection method based on consistency regularization in high-resolution remote sensing images</a></p>
         <p class="pub-authors">C. Han, C. Wu, M. Hu, J. Li, <strong>H. Chen</strong></p>
         <p class="pub-venue">IEEE Transactions on Geoscience and Remote Sensing (<strong>TGRS</strong>), 2024</p>
         <div class="pub-badges"><span class="badge">ESI Highly Cited</span><span class="pillar-badge" data-pillar="p3">labels</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://ieeexplore.ieee.org/document/10437893" target="_blank">Paper</a>
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/10445496" target="_blank">Paper</a>
         </div>
       </div>
     </div>
 
     <div class="pub-card" data-pillars="p3">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10495037" target="_blank">Generalized few-shot semantic segmentation in remote sensing: Challenge and benchmark</a></p>
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10741284" target="_blank">Generalized few-shot semantic segmentation in remote sensing: Challenge and benchmark</a></p>
         <p class="pub-authors">C. Broni-Bediako, J. Xia, J. Song, <strong>H. Chen</strong>, N. Yokoya</p>
         <p class="pub-venue">IEEE Geoscience and Remote Sensing Letters (<strong>GRSL</strong>), 2024</p>
         <div class="pub-badges"><span class="pillar-badge" data-pillar="p3">labels</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://ieeexplore.ieee.org/document/10495037" target="_blank">Paper</a>
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/10741284" target="_blank">Paper</a>
         </div>
       </div>
     </div>
@@ -450,24 +584,24 @@
 
     <div class="pub-card" data-pillars="p1 p3">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10641836" target="_blank">Change detection between optical remote sensing imagery and map data via Segment Anything Model (SAM)</a></p>
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10642789" target="_blank">Change detection between optical remote sensing imagery and map data via Segment Anything Model (SAM)</a></p>
         <p class="pub-authors"><strong>H. Chen</strong>, J. Song, N. Yokoya</p>
         <p class="pub-venue">IEEE International Geoscience and Remote Sensing Symposium (<strong>IGARSS</strong>), 2024</p>
         <div class="pub-badges"><span class="badge">Oral</span><span class="pillar-badge" data-pillar="p1">data</span><span class="pillar-badge" data-pillar="p3">labels</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://ieeexplore.ieee.org/document/10641836" target="_blank">Paper</a>
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/10642789" target="_blank">Paper</a>
         </div>
       </div>
     </div>
 
     <div class="pub-card" data-pillars="p3">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10641000" target="_blank">OpenEarthMap benchmark suite and its applications</a></p>
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10640801" target="_blank">OpenEarthMap benchmark suite and its applications</a></p>
         <p class="pub-authors">N. Yokoya, J. Xia, J. Song, C. Broni-Bediako, <strong>H. Chen</strong></p>
         <p class="pub-venue">IEEE International Geoscience and Remote Sensing Symposium (<strong>IGARSS</strong>), 2024</p>
         <div class="pub-badges"><span class="badge">Oral</span><span class="pillar-badge" data-pillar="p3">labels</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://ieeexplore.ieee.org/document/10641000" target="_blank">Paper</a>
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/10640801" target="_blank">Paper</a>
         </div>
       </div>
     </div>
@@ -485,7 +619,12 @@
       </div>
     </div>
 
-    <!-- ============== 2023 ============== -->
+      </div>
+    </section>
+
+    <section class="year-group">
+      <h2 class="year-label">2023</h2>
+      <div class="year-items">
 
     <div class="pub-card" data-pillars="p3">
       <div class="pub-body">
@@ -503,7 +642,7 @@
     <div class="pub-card" data-pillars="p1 p3">
       <div class="pub-body">
         <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S092427162300062X" target="_blank">Fourier domain structural relationship analysis for unsupervised multimodal change detection</a></p>
-        <p class="pub-authors"><strong>H. Chen</strong>, M. Chini, N. Yokoya</p>
+        <p class="pub-authors"><strong>H. Chen</strong>, N. Yokoya, M. Chini</p>
         <p class="pub-venue">ISPRS Journal of Photogrammetry and Remote Sensing, 2023</p>
         <div class="pub-badges"><span class="badge">ESI Highly Cited</span><span class="pillar-badge" data-pillar="p1">data</span><span class="pillar-badge" data-pillar="p3">labels</span></div>
         <div class="pub-links">
@@ -515,33 +654,38 @@
 
     <div class="pub-card" data-pillars="p2">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10268360" target="_blank">Change Guiding Network: Incorporating change prior to guide change detection in remote sensing imagery</a></p>
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10234560" target="_blank">Change Guiding Network: Incorporating change prior to guide change detection in remote sensing imagery</a></p>
         <p class="pub-authors">C. Han, C. Wu, H. Guo, M. Hu, J. Li, <strong>H. Chen</strong></p>
         <p class="pub-venue">IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (<strong>JSTARS</strong>), 2023</p>
         <div class="pub-badges"><span class="badge">ESI Highly Cited</span><span class="pillar-badge" data-pillar="p2">architecture</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://ieeexplore.ieee.org/document/10268360" target="_blank">Paper</a>
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/10234560" target="_blank">Paper</a>
         </div>
       </div>
     </div>
 
     <div class="pub-card" data-pillars="p2">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10093202" target="_blank">HANet: A hierarchical attention network for change detection with bitemporal very-high-resolution remote sensing images</a></p>
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10093022" target="_blank">HANet: A hierarchical attention network for change detection with bitemporal very-high-resolution remote sensing images</a></p>
         <p class="pub-authors">C. Han, C. Wu, H. Guo, M. Hu, <strong>H. Chen</strong></p>
         <p class="pub-venue">IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (<strong>JSTARS</strong>), 2023</p>
         <div class="pub-badges"><span class="badge">ESI Highly Cited</span><span class="pillar-badge" data-pillar="p2">architecture</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://ieeexplore.ieee.org/document/10093202" target="_blank">Paper</a>
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/10093022" target="_blank">Paper</a>
         </div>
       </div>
     </div>
 
-    <!-- ============== 2022 ============== -->
+      </div>
+    </section>
+
+    <section class="year-group">
+      <h2 class="year-label">2022</h2>
+      <div class="year-items">
 
     <div class="pub-card" data-pillars="p1 p3">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/9984688" target="_blank">Unsupervised multimodal change detection based on structural relationship graph representational learning</a></p>
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/abstract/document/9984688" target="_blank">Unsupervised multimodal change detection based on structural relationship graph representation learning</a></p>
         <p class="pub-authors"><strong>H. Chen</strong>, N. Yokoya, C. Wu, B. Du</p>
         <p class="pub-venue">IEEE Transactions on Geoscience and Remote Sensing (<strong>TGRS</strong>), 2022</p>
         <div class="pub-badges"><span class="pillar-badge" data-pillar="p1">data</span><span class="pillar-badge" data-pillar="p3">labels</span></div>
@@ -567,31 +711,41 @@
 
     <div class="pub-card" data-pillars="p2">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/9883685" target="_blank">Dual-tasks Siamese transformer framework for building damage assessment</a></p>
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/9883139" target="_blank">Dual-tasks Siamese transformer framework for building damage assessment</a></p>
         <p class="pub-authors"><strong>H. Chen</strong>, E. Nemni, S. Vallecorsa, X. Li, C. Wu, L. Bromley</p>
         <p class="pub-venue">IEEE International Geoscience and Remote Sensing Symposium (<strong>IGARSS</strong>), 2022</p>
         <div class="pub-badges"><span class="badge">Oral</span><span class="pillar-badge" data-pillar="p2">architecture</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://ieeexplore.ieee.org/document/9883685" target="_blank">Paper</a>
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/9883139" target="_blank">Paper</a>
         </div>
       </div>
     </div>
 
-    <!-- ============== 2021 ============== -->
+      </div>
+    </section>
+
+    <section class="year-group">
+      <h2 class="year-label">2021</h2>
+      <div class="year-items">
 
     <div class="pub-card" data-pillars="p2">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0303243421001823" target="_blank">An investigation of traffic density changes inside Wuhan during the COVID-19 epidemic with GF-2 time-series images</a></p>
+        <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0303243421002105" target="_blank">An investigation of traffic density changes inside Wuhan during the COVID-19 epidemic with GF-2 time-series images</a></p>
         <p class="pub-authors">C. Wu, Y. Guo, H. Guo, J. Yuan, L. Ru, <strong>H. Chen</strong>, B. Du, L. Zhang</p>
         <p class="pub-venue">International Journal of Applied Earth Observation and Geoinformation (<strong>JAG</strong>), 2021</p>
         <div class="pub-badges"><span class="pillar-badge" data-pillar="p2">architecture</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://www.sciencedirect.com/science/article/pii/S0303243421001823" target="_blank">Paper</a>
+          <a class="pub-link" href="https://www.sciencedirect.com/science/article/pii/S0303243421002105" target="_blank">Paper</a>
         </div>
       </div>
     </div>
 
-    <!-- ============== 2020 ============== -->
+      </div>
+    </section>
+
+    <section class="year-group">
+      <h2 class="year-label">2020</h2>
+      <div class="year-items">
 
     <div class="pub-card" data-pillars="p1 p2">
       <div class="pub-body">
@@ -606,20 +760,28 @@
       </div>
     </div>
 
-    <!-- ============== 2019 ============== -->
+      </div>
+    </section>
+
+    <section class="year-group">
+      <h2 class="year-label">2019</h2>
+      <div class="year-items">
 
     <div class="pub-card" data-pillars="p2">
       <div class="pub-body">
-        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/8896915" target="_blank">Deep Siamese multi-scale convolutional network for change detection in multi-temporal VHR images</a></p>
+        <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/8866947" target="_blank">Deep Siamese multi-scale convolutional network for change detection in multi-temporal VHR images</a></p>
         <p class="pub-authors"><strong>H. Chen</strong>, C. Wu, B. Du, L. Zhang</p>
         <p class="pub-venue">International Workshop on the Analysis of Multitemporal Remote Sensing Images (<strong>MultiTemp</strong>), 2019</p>
         <div class="pub-badges"><span class="badge">Oral</span><span class="pillar-badge" data-pillar="p2">architecture</span></div>
         <div class="pub-links">
-          <a class="pub-link" href="https://ieeexplore.ieee.org/document/8896915" target="_blank">Paper</a>
+          <a class="pub-link" href="https://ieeexplore.ieee.org/document/8866947" target="_blank">Paper</a>
           <a class="pub-link" href="https://github.com/ChenHongruixuan/DSMSCN" target="_blank">Code</a>
         </div>
       </div>
     </div>
+
+      </div>
+    </section>
 
   </div><!-- /pub-list -->
 
@@ -629,21 +791,42 @@
     For the most current list with citation counts, see my <a href="https://scholar.google.com/citations?user=XOk4Cf0AAAAJ&hl=en" target="_blank">Google Scholar profile</a>.
   </p>
 
+  <footer class="footer">
+    <p>Hongruixuan Chen &nbsp;&middot;&nbsp; RIKEN AIP</p>
+    <p class="footer-note" id="passes-note" hidden>The satellites on this page: one optical, one radar, imaging the same ground. Pixels that changed between their passes stay lit. <button type="button" id="passes-toggle">Pause</button></p>
+  </footer>
+
 </div><!-- /container -->
 
 <!-- Back to top -->
-<div id="back_top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
-  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
-</div>
+<button id="back_top" type="button" aria-label="Back to top" title="Back to top">
+  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
 <script>
-var btn = document.getElementById('back_top');
-window.addEventListener('scroll', function() {
-  if ((document.documentElement.scrollTop || document.body.scrollTop) > 400) {
-    btn.style.display = 'flex';
-  } else {
-    btn.style.display = 'none';
+(function() {
+  /* Back to top */
+  var btn = document.getElementById('back_top');
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function onScroll() {
+    btn.classList.toggle('is-visible', (window.pageYOffset || document.documentElement.scrollTop) > 400);
   }
-});
+  window.addEventListener('scroll', onScroll, { passive: true });
+  btn.addEventListener('click', function() {
+    window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
+  });
+  onScroll();
+
+  /* Closed sections are opened for printing, so that a printed copy is complete, and closed again afterwards. */
+  var opened = [];
+  window.addEventListener('beforeprint', function() {
+    opened = Array.prototype.filter.call(document.querySelectorAll('details'), function(d) { return !d.open; });
+    opened.forEach(function(d) { d.open = true; });
+  });
+  window.addEventListener('afterprint', function() {
+    opened.forEach(function(d) { d.open = false; });
+    opened = [];
+  });
+})();
 </script>
 
 <script>
@@ -673,6 +856,9 @@ window.addEventListener('scroll', function() {
       preview.hidden = false;
       panes.forEach(function(p) { p.hidden = p.getAttribute('data-pane') !== pillar; });
     }
+    /* With no topic selected, a description is only a peek: it floats over the list
+       rather than pushing the whole list down and back up as the pointer passes. */
+    preview.classList.toggle('is-floating', pillar !== 'all' && activeFilter === 'all');
   }
 
   function applyFilter(filter) {
@@ -683,6 +869,10 @@ window.addEventListener('scroll', function() {
       var show = filter === 'all' || tags.indexOf(filter) !== -1;
       c.classList.toggle('is-hidden', !show);
       if (show) visible += 1;
+    });
+    /* A year with nothing left to show is hidden together with its label. */
+    Array.prototype.forEach.call(document.querySelectorAll('.year-group'), function(g) {
+      g.hidden = !g.querySelector('.pub-card:not(.is-hidden)');
     });
     btns.forEach(function(b) {
       b.setAttribute('aria-pressed', b.getAttribute('data-pillar') === filter ? 'true' : 'false');
@@ -696,12 +886,14 @@ window.addEventListener('scroll', function() {
   }
 
   btns.forEach(function(b) {
-    b.addEventListener('mouseenter', function() {
-      setPreview(b.getAttribute('data-pillar'));
-    });
-    b.addEventListener('focus', function() {
-      setPreview(b.getAttribute('data-pillar'));
-    });
+    /* Pointing at a topic previews its description. Pointing at "All" changes nothing:
+       hiding the description there would make the list jump. */
+    function peek() {
+      var pillar = b.getAttribute('data-pillar');
+      setPreview(pillar === 'all' ? activeFilter : pillar);
+    }
+    b.addEventListener('mouseenter', peek);
+    b.addEventListener('focus', peek);
     b.addEventListener('click', function() {
       applyFilter(b.getAttribute('data-pillar'));
     });
@@ -709,6 +901,10 @@ window.addEventListener('scroll', function() {
 
   row.addEventListener('mouseleave', function() {
     setPreview(activeFilter);
+  });
+  /* The same when keyboard focus moves on, so that a peeked description does not stay behind. */
+  row.addEventListener('focusout', function(e) {
+    if (!row.contains(e.relatedTarget)) setPreview(activeFilter);
   });
 
   var initial = (location.hash || '').replace('#', '');
@@ -720,5 +916,7 @@ window.addEventListener('scroll', function() {
 })();
 </script>
 
+<!-- The satellites in the margins (remove this line to switch them off). -->
+<script src="./Files/passes.js" async></script>
 </body>
 </html>

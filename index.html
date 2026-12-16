@@ -5,6 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="robots" content="index, follow" />
 <meta name="keywords" content="CHEN Hongruixuan, Remote Sensing, Image Processing, Deep Learning, Change Detection">
+<meta name="description" content="Hongruixuan Chen is a RIKEN Special Postdoctoral Researcher in the Geoinformatics Team at RIKEN AIP. His research is about teaching machines to understand a changing Earth from space: what is on the ground, what has changed, and what that change means." />
+<meta name="theme-color" content="#fbfaf7" />
+<link rel="canonical" href="https://chrx97.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Hongruixuan Chen" />
+<meta property="og:description" content="Hongruixuan Chen is a RIKEN Special Postdoctoral Researcher in the Geoinformatics Team at RIKEN AIP. His research is about teaching machines to understand a changing Earth from space: what is on the ground, what has changed, and what that change means." />
+<meta property="og:url" content="https://chrx97.com/" />
+<meta property="og:image" content="https://chrx97.com/Files/CHRX_2021.jpg" />
+<meta name="twitter:card" content="summary" />
+<link rel="preload" href="./Files/fonts/homepage-sans.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="./Files/fonts/homepage-serif.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="./Files/style.css" />
 <link rel="shortcut icon" href="./Files/icon.jpg" />
 <title>Hongruixuan Chen</title>
@@ -15,16 +26,16 @@
 <!-- Navbar -->
 <nav class="navbar">
   <div class="navbar-inner">
-    <a href="./index.html" class="navbar-brand">Hongruixuan Chen</a>
+    <a href="./index.html" class="navbar-brand" aria-label="Hongruixuan Chen, home page"><span class="brand-full">Hongruixuan Chen</span><span class="brand-short" aria-hidden="true">H. Chen</span></a>
     <ul class="navbar-links">
       <li><a href="./research.html">Research</a></li>
       <li><a href="https://scholar.google.com/citations?user=XOk4Cf0AAAAJ&hl=en" target="_blank">Publications</a></li>
       <li class="navbar-dropdown">
         <a href="./challenge.html" class="navbar-dropdown-trigger">Challenge</a>
-        <div class="navbar-dropdown-menu" role="menu">
-          <a href="./challenge.html" role="menuitem">BRIGHT Challenge</a>
-          <a href="https://www.grss-ieee.org/technical-committees/image-analysis-and-data-fusion/?tab=data-fusion-contest" target="_blank" role="menuitem">IEEE GRSS Data Fusion Contest</a>
-          <a href="https://cliffbb.github.io/OEM-Fewshot-Challenge/" target="_blank" role="menuitem">OpenEarthMap Few-Shot Challenge</a>
+        <div class="navbar-dropdown-menu">
+          <a href="./challenge.html">BRIGHT Challenge</a>
+          <a href="https://www.grss-ieee.org/technical-committees/image-analysis-and-data-fusion/?tab=data-fusion-contest" target="_blank">IEEE GRSS Data Fusion Contest</a>
+          <a href="https://cliffbb.github.io/OEM-Fewshot-Challenge/" target="_blank">OpenEarthMap Few-Shot Challenge</a>
         </div>
       </li>
       <!-- <li><a href="./life.html">Life</a></li> -->
@@ -36,13 +47,14 @@
 <div class="container">
 
   <!-- Hero -->
-  <section class="hero">
-    <img class="hero-photo" src="./Files/CHRX_2021.jpg" alt="Hongruixuan Chen" />
+  <header class="hero">
+    <img class="hero-photo" src="./Files/thumbs/CHRX_2021-296.webp" srcset="./Files/thumbs/CHRX_2021-296.webp 2x, ./Files/thumbs/CHRX_2021-444.webp 3x" width="148" height="148" alt="Hongruixuan Chen" decoding="async" />
     <div class="hero-info">
       <h1 class="hero-name">Hongruixuan Chen</h1>
+      <p class="hero-statement">Multimodal AI for understanding a changing planet.</p>
       <p class="hero-affil">
-        <a href="https://www.riken.jp/en/careers/programs/spdr/index.html" target="_blank">RIKEN Special Postdoctoral Researcher (基礎科学特別研究員)</a><br />
-        <a href="https://aip.riken.jp/labs/domain_intel/geoinf/?lang=en" target="_blank">Geoinformatics Team</a><br />
+        <a href="https://www.riken.jp/en/careers/programs/spdr/index.html" target="_blank">RIKEN Special Postdoctoral Researcher <span class="jp" lang="ja">(基礎科学特別研究員)</span></a><br />
+        <a href="https://aip.riken.jp/labs/domain_intel/geoinf/?lang=en" target="_blank">Geoinformatics Team</a>,
         <a href="https://www.riken.jp/en/research/labs/aip/" target="_blank">RIKEN Center for Advanced Intelligence Project (AIP)</a>
       </p>
       <div class="hero-meta">
@@ -82,19 +94,30 @@
         </a>
       </div>
     </div>
-  </section>
+  </header>
+
+  <script>
+  /* The address is put together here so that it is not harvested from the source.
+     It runs right after the header, so nothing slow further down the page can delay it. */
+  Array.prototype.forEach.call(document.querySelectorAll('.email-protect'), function(el) {
+    var e = el.getAttribute('data-u') + '@' + el.getAttribute('data-d');
+    el.outerHTML = '<a href="mailto:' + e + '">' + e + '</a>';
+  });
+  </script>
 
   <!-- Short Bio -->
-  <section class="section">
-    <h2 class="section-title">About</h2>
-    <p>Hongruixuan Chen is RIKEN SPDR Fellow at Geoinformatics Team, RIKEN AIP. He received his Ph.D. from the <a href="http://www.ms.k.u-tokyo.ac.jp/" target="_blank">Machine Learning and Statistical Data Analysis Lab</a> at The University of Tokyo, where he was fortunate to be supervised by <a href="https://naotoyokoya.com/" target="_blank">Prof. Naoto Yokoya</a>. He serves as co-lead of WG-MIA within the <a href="https://www.grss-ieee.org/technical-committees/image-analysis-and-data-fusion/" target="_blank">Image Analysis and Data Fusion Technical Committee (IADF TC)</a>. He was also an academic visitor at the <a href="https://prs.igp.ethz.ch/" target="_blank">Photogrammetry and Remote Sensing Group</a>, ETH Zurich, and a former intern at <a href="https://unosat.org/" target="_blank">The United Nations Satellite Center (UNOSAT)</a>. </p>
-    <p>His research uses machine learning and computer vision to make sense of multi-sensor Earth observation data. The work covers <a href="./research.html#p1">multi-sensor data interpretation</a>, <a href="./research.html#p2">EO-specialized architectures</a>, and <a href="./research.html#p3">label-efficient training</a>, with <a href="./research.html#pf">foundation models for geoscience</a> as a more recent thread. Applications span disaster response, land-cover mapping, urban planning, and environmental monitoring.</p>
-
+  <section class="row" id="about">
+    <h2 class="row-label">About</h2>
+    <div class="row-body prose">
+    <p>Hongruixuan Chen is a RIKEN SPDR Fellow at the Geoinformatics Team, RIKEN AIP. He received his Ph.D. from the <a href="http://www.ms.k.u-tokyo.ac.jp/" target="_blank">Machine Learning and Statistical Data Analysis Lab</a> at The University of Tokyo, where he was fortunate to be supervised by <a href="https://naotoyokoya.com/" target="_blank">Prof. Naoto Yokoya</a>. He serves as co-lead of WG-MIA within the <a href="https://www.grss-ieee.org/technical-committees/image-analysis-and-data-fusion/" target="_blank">Image Analysis and Data Fusion Technical Committee (IADF TC)</a>. He was also an academic visitor at the <a href="https://prs.igp.ethz.ch/" target="_blank">Photogrammetry and Remote Sensing Group</a>, ETH Zurich, and a former intern at the <a href="https://unosat.org/" target="_blank">United Nations Satellite Centre (UNOSAT)</a>.</p>
+    <p>His research is about teaching machines to understand a changing Earth from space. He develops learning methods that bring together different kinds of data to tell what is on the ground, what has changed, and what that change means, even when labeled data are scarce. Much of this work is driven by disaster response, where timely, all-weather information matters most, and it reaches the community through open datasets, benchmarks and challenges such as <a href="https://github.com/ChenHongruixuan/BRIGHT" target="_blank">BRIGHT</a>. A newer thread asks whether foundation models and AI agents can take Earth observation beyond making maps, toward trustworthy reasoning about what they show. The <a href="./research.html">research page</a> groups the publications by direction.</p>
+    </div>
   </section>
 
   <!-- News -->
-  <section class="section">
-    <h2 class="section-title">News</h2>
+  <section class="row" id="news">
+    <h2 class="row-label">News</h2>
+    <div class="row-body">
     <ul class="news-list" id="news-list">
       <li class="news-item" data-year="2026"><span class="news-date">2026.12</span><span>One paper has been accepted by <strong>IEEE TGRS</strong>.</span></li>
       <li class="news-item" data-year="2026"><span class="news-date">2026.12</span><span>Four papers have been accepted by <strong>AAAI 2027</strong>.</span></li>
@@ -111,11 +134,11 @@
       <li class="news-item" data-year="2026"><span class="news-date">2026.06</span><span>One paper has been accepted by <strong>ISPRS J P&amp;RS</strong> (<a href="https://www.sciencedirect.com/science/article/pii/S0924271626002637?ref=pdf_download&fr=RR-2&rr=a063c63cb8d38cf4" target="_blank">link</a>).</span></li>
       <li class="news-item" data-year="2026"><span class="news-date">2026.05</span><span>The 2025 IEEE Data Fusion Contest winning-solutions summary paper has been published in <strong>IEEE JSTARS</strong> (<a href="https://ieeexplore.ieee.org/document/11536770" target="_blank">link</a>).</span></li>
       <li class="news-item" data-year="2026"><span class="news-date">2026.05</span><span>BRIGHT and HyperSIGMA have been awarded as <strong>ESI Hot Paper</strong>.</span></li>
-      <li class="news-item" data-year="2026"><span class="news-date">2026.05</span><span>Our review paper Earth Observation for Disaster Mapping: Benchmarks, Methods, Challenges and Future Perspectives is online now (<a href="https://chrx97.com/challenge.html" target="_blank">link</a>).</span></li>
+      <li class="news-item" data-year="2026"><span class="news-date">2026.05</span><span>Our review paper Earth Observation for Disaster Mapping: Benchmarks, Methods, Challenges and Future Perspectives is online now (<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6725082" target="_blank">link</a>).</span></li>
       <li class="news-item" data-year="2026"><span class="news-date">2026.05</span><span>Nominated as a judge for the <a href="https://www.egu.eu/awards-medals/ospp-award/" target="_blank">Outstanding Student and PhD candidate Presentation Awards</a> at EGU26.</span></li>
-      <li class="news-item" data-year="2026"><span class="news-date">2026.04</span><span>Joined RIKEN AIP as a <a href="https://www.riken.jp/en/careers/programs/spdr/index.html" target="_blank">RIKEN Special Postdoctoral Researcher (基礎科学特別研究員)</a>.</span></li>
+      <li class="news-item" data-year="2026"><span class="news-date">2026.04</span><span>Joined RIKEN AIP as a <a href="https://www.riken.jp/en/careers/programs/spdr/index.html" target="_blank">RIKEN Special Postdoctoral Researcher <span class="jp" lang="ja">(基礎科学特別研究員)</span></a>.</span></li>
       <li class="news-item" data-year="2026"><span class="news-date">2026.03</span><span>We launched the BRIGHT Challenge at CVPR 2026 MONTI (<a href="https://chrx97.com/challenge.html" target="_blank">link</a>).</span></li>
-      <li class="news-item" data-year="2026"><span class="news-date">2026.03</span><span>Awarded the UTokyo President's Award. I am really grateful to Prof. Naoto Yokoya for his continuous guidance and great support (<a href="https://www.u-tokyo.ac.jp/ja/students/events/h12_01.html" target="_blank">link</a>).</span></li>
+      <li class="news-item" data-year="2026"><span class="news-date">2026.03</span><span>Awarded the UTokyo President’s Award. I am really grateful to Prof. Naoto Yokoya for his continuous guidance and great support (<a href="https://www.u-tokyo.ac.jp/ja/students/events/h12_01.html" target="_blank">link</a>).</span></li>
       <li class="news-item" data-year="2026"><span class="news-date">2026.02</span><span>Three papers have been accepted by <strong>CVPR 2026</strong> (<a href="https://arxiv.org/abs/2603.17528" target="_blank">link 1</a>, <a href="https://arxiv.org/abs/2507.04678" target="_blank">link 2</a>, <a href="https://arxiv.org/abs/2604.08896" target="_blank">link 3</a>).</span></li>
       <li class="news-item" data-year="2026"><span class="news-date">2026.02</span><span>One paper has been accepted by <strong>ISPRS J P&amp;RS</strong> (<a href="https://www.sciencedirect.com/science/article/pii/S0924271626000559" target="_blank">link</a>).</span></li>
       <li class="news-item" data-year="2026"><span class="news-date">2026.01</span><span>One paper has been accepted by <strong>JAG</strong> (<a href="https://linkinghub.elsevier.com/retrieve/pii/S1569843226000415" target="_blank">link</a>).</span></li>
@@ -137,16 +160,69 @@
       <li class="news-item" data-year="2024"><span class="news-date">2024.03</span><span>Co-organised the <a href="https://cliffbb.github.io/OEM-Fewshot-Challenge/" target="_blank">OpenEarthMap Land Cover Mapping Few-Shot Challenge</a> at CVPR Workshop 2024.</span></li>
       <li class="news-item" data-year="2024"><span class="news-date">2024.01</span><span>Started a six-month academic visit at the <a href="https://prs.igp.ethz.ch/" target="_blank">Photogrammetry &amp; Remote Sensing Group</a>, ETH Zürich.</span></li>
     </ul>
-    <button class="news-more" id="news-more" type="button">Show more</button>
+    <button class="news-more" id="news-more" type="button" aria-controls="news-list" aria-expanded="false">Earlier news</button>
+    <script>
+    /* Shows the news of the last half year and keeps the rest behind "Earlier news".
+       The half year is counted from the day the page is read, so the list keeps itself short.
+       It runs as soon as the list exists, so the long list is never flashed first. */
+    (function() {
+      var list  = document.getElementById('news-list');
+      var more  = document.getElementById('news-more');
+      var items = Array.prototype.slice.call(list.querySelectorAll('.news-item'));
+      if (!items.length || !more) return;
+
+      var MONTHS = 6;      /* how far back "recent" reaches */
+      var AT_LEAST = 6;    /* never show fewer than this, however quiet the half year was */
+
+      var now = new Date();
+      var oldest = now.getFullYear() * 12 + now.getMonth() - MONTHS;
+      var recent = 0;      /* the list is newest first: count the items at its head that are recent */
+      while (recent < items.length) {
+        var m = /^(\d{4})\.(\d{1,2})/.exec(items[recent].querySelector('.news-date').textContent.replace(/\s/g, ''));
+        if (!m || m[1] * 12 + (m[2] - 1) < oldest) break;
+        recent++;
+      }
+      recent = Math.max(recent, Math.min(AT_LEAST, items.length));
+      if (recent >= items.length) { more.hidden = true; return; }
+
+      var open = false;
+      function render() {
+        items.forEach(function(li, idx) {
+          li.style.display = open || idx < recent ? '' : 'none';
+        });
+        more.textContent = open ? 'Show less' : 'Earlier news';
+        more.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+
+      more.addEventListener('click', function() {
+        /* When the list is folded again, keep the button where it is on screen. */
+        var before = more.getBoundingClientRect().top;
+        open = !open;
+        render();
+        if (!open) {
+          var shift = more.getBoundingClientRect().top - before;
+          try { window.scrollBy({ top: shift, left: 0, behavior: 'instant' }); }
+          catch (e) { window.scrollBy(0, shift); }
+        }
+      });
+
+      render();
+    })();
+    </script>
+    </div>
   </section>
 
-  <!-- Selected Publications -->
-  <section class="section">
-    <h2 class="section-title">Selected Papers</h2>
+  <!-- Selected Publications
+       The pictures are small copies (in Files/thumbs/) of the originals in Files/, so that the page loads quickly.
+       A new card can point straight at an original and will look the same, only heavier to load:
+       <img class="pub-img" src="./Files/NAME.png" alt="NAME" loading="lazy" /> -->
+  <section class="row" id="papers">
+    <h2 class="row-label">Selected papers</h2>
+    <div class="row-body">
     <div class="pub-list">
 
       <div class="pub-card">
-        <img class="pub-img" src="Files/EO4Disaster.png" alt="Earth Observation for Disaster Mapping" loading="lazy" />
+        <img class="pub-img" src="./Files/thumbs/EO4Disaster-400.webp" srcset="./Files/thumbs/EO4Disaster-400.webp 400w, ./Files/thumbs/EO4Disaster-1100.webp 1100w" sizes="(max-width: 760px) calc(100vw - 42px), 156px" width="400" height="329" alt="Earth Observation for Disaster Mapping" loading="lazy" decoding="async" />
         <div class="pub-body">
           <p class="pub-title"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6725082" target="_blank">Earth observation for disaster mapping: Benchmarks, methods, challenges and future perspectives</a></p>
           <p class="pub-authors"><strong>H. Chen</strong>*, J. Song*, W. Xuan*, J. Wang*, H. Qi, Z. Zhou, P. Dai, O. Dietrich, E. Gutierrez, L. Bromley, E. Nemni, Y. Ou, J. Zhao, Z. Zheng, Y. Xu, R. H&auml;nsch, W. Jiao, M. Chini, C. Persello, J. Xia, S. Lu, L. Wang, Z. Zhu, E. Shelhamer, J. Chanussot, K. Schindler, N. Yokoya</p>
@@ -158,7 +234,7 @@
       </div>
 
       <div class="pub-card">
-        <img class="pub-img" src="Files/IM4CD.png" alt="IM4CD" loading="lazy" />
+        <img class="pub-img" src="./Files/thumbs/IM4CD-400.webp" srcset="./Files/thumbs/IM4CD-400.webp 400w, ./Files/thumbs/IM4CD-713.webp 713w" sizes="(max-width: 760px) calc(100vw - 42px), 156px" width="400" height="296" alt="IM4CD" loading="lazy" decoding="async" />
         <div class="pub-body">
           <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0924271626000559" target="_blank">Multimodal remote sensing change detection: An image matching perspective</a></p>
           <p class="pub-authors"><strong>H. Chen</strong>, C. Lan, J. Song, D. Ibañez, J. Xia, K. Schindler, N. Yokoya</p>
@@ -171,10 +247,10 @@
       </div>
 
       <div class="pub-card">
-        <img class="pub-img" src="Files/bright_overall_linkedin.jpg" alt="BRIGHT" loading="lazy" />
+        <img class="pub-img" src="./Files/thumbs/bright_overall_linkedin-400.webp" srcset="./Files/thumbs/bright_overall_linkedin-400.webp 400w, ./Files/thumbs/bright_overall_linkedin-1100.webp 1100w" sizes="(max-width: 760px) calc(100vw - 42px), 156px" width="400" height="486" alt="BRIGHT" loading="lazy" decoding="async" />
         <div class="pub-body">
           <p class="pub-title"><a href="https://essd.copernicus.org/articles/17/6217/2025/essd-17-6217-2025.html" target="_blank">BRIGHT: A globally distributed multimodal building damage assessment dataset with very-high-resolution for all-weather disaster response</a></p>
-          <p class="pub-authors"><strong>H. Chen</strong>, J. Song, O. Dietrich, C. Broni-Bediako, W. Xuan, J. Wang, X. Shao, Y. Wei, J. Xia, C. Lan, K. Schindler and N. Yokoya</p>
+          <p class="pub-authors"><strong>H. Chen</strong>, J. Song, O. Dietrich, C. Broni-Bediako, W. Xuan, J. Wang, X. Shao, Y. Wei, J. Xia, C. Lan, K. Schindler, N. Yokoya</p>
           <p class="pub-venue">Earth System Science Data (<strong>ESSD</strong>), 2025</p>
           <div class="pub-badges"><span class="badge badge-hot">IEEE Data Fusion Contest 2025</span><span class="badge badge-hot">ESI Hot Paper</span><span class="badge">ESI Highly Cited Paper</span></div>
           <div class="pub-links">
@@ -187,10 +263,10 @@
       </div>
 
       <div class="pub-card">
-        <img class="pub-img" src="Files/ChangeMamba.png" alt="ChangeMamba" loading="lazy" />
+        <img class="pub-img" src="./Files/thumbs/ChangeMamba-400.webp" srcset="./Files/thumbs/ChangeMamba-400.webp 400w, ./Files/thumbs/ChangeMamba-1100.webp 1100w" sizes="(max-width: 760px) calc(100vw - 42px), 156px" width="400" height="274" alt="ChangeMamba" loading="lazy" decoding="async" />
         <div class="pub-body">
           <p class="pub-title"><a href="https://ieeexplore.ieee.org/document/10565926" target="_blank">ChangeMamba: Remote sensing change detection with spatio-temporal state space model</a></p>
-          <p class="pub-authors"><strong>H. Chen*</strong>, J. Song*, C. Han, J. Xia, and N. Yokoya</p>
+          <p class="pub-authors"><strong>H. Chen</strong>*, J. Song*, C. Han, J. Xia, N. Yokoya</p>
           <p class="pub-venue">IEEE Transactions on Geoscience and Remote Sensing (<strong>TGRS</strong>), 2024</p>
           <div class="pub-badges"><span class="badge badge-hot">ESI Hot Paper</span><span class="badge">ESI Highly Cited Paper</span></div>
           <div class="pub-links">
@@ -202,10 +278,10 @@
       </div>
 
       <div class="pub-card">
-        <img class="pub-img" src="Files/FDMCD.png" alt="FDMCD" loading="lazy" />
+        <img class="pub-img" src="./Files/thumbs/FDMCD-400.webp" srcset="./Files/thumbs/FDMCD-400.webp 400w, ./Files/thumbs/FDMCD-1100.webp 1100w" sizes="(max-width: 760px) calc(100vw - 42px), 156px" width="400" height="323" alt="FDMCD" loading="lazy" decoding="async" />
         <div class="pub-body">
           <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S092427162300062X" target="_blank">Fourier domain structural relationship analysis for unsupervised multimodal change detection</a></p>
-          <p class="pub-authors"><strong>H. Chen</strong>, N. Yokoya, and M. Chini</p>
+          <p class="pub-authors"><strong>H. Chen</strong>, N. Yokoya, M. Chini</p>
           <p class="pub-venue">ISPRS Journal of Photogrammetry and Remote Sensing, 2023</p>
           <div class="pub-badges"><span class="badge">ESI Highly Cited Paper</span></div>
           <div class="pub-links">
@@ -216,10 +292,10 @@
       </div>
 
       <div class="pub-card">
-        <img class="pub-img" src="Files/I3PE.png" alt="I3PE" loading="lazy" />
+        <img class="pub-img" src="./Files/thumbs/I3PE-400.webp" srcset="./Files/thumbs/I3PE-400.webp 400w, ./Files/thumbs/I3PE-1100.webp 1100w" sizes="(max-width: 760px) calc(100vw - 42px), 156px" width="400" height="203" alt="I3PE" loading="lazy" decoding="async" />
         <div class="pub-body">
           <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S092427162300309X" target="_blank">Exchange means change: An unsupervised single-temporal change detection framework based on intra- and inter-image patch exchange</a></p>
-          <p class="pub-authors"><strong>H. Chen</strong>, J. Song, C. Wu, B. Du, and N. Yokoya</p>
+          <p class="pub-authors"><strong>H. Chen</strong>, J. Song, C. Wu, B. Du, N. Yokoya</p>
           <p class="pub-venue">ISPRS Journal of Photogrammetry and Remote Sensing, 2023</p>
           <div class="pub-links">
             <a class="pub-link" href="https://www.sciencedirect.com/science/article/pii/S092427162300309X" target="_blank">Paper</a>
@@ -234,7 +310,13 @@
       View all publications on Google Scholar
       <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
     </a>
+    </div>
   </section>
+
+  <!-- Experience, fundings, services, awards, resources: folded, one click away -->
+  <section class="row" id="more">
+    <h2 class="row-label">More</h2>
+    <div class="row-body">
 
   <!-- Collapsible: Experience -->
   <details class="collapsible">
@@ -247,7 +329,7 @@
       <div class="exp-row"><span class="exp-date">2024.01 – 2024.07</span><span>Academic Visitor, <a href="https://prs.igp.ethz.ch/" target="_blank">Photogrammetry &amp; Remote Sensing Group</a>, <a href="https://ethz.ch/en.html" target="_blank">ETH Zurich</a> — Host: <a href="https://scholar.google.com/citations?user=FZuNgqIAAAAJ&hl=en" target="_blank">Prof. Konrad Schindler</a></span></div>
       <div class="exp-row"><span class="exp-date">2023.05 – 2024.01</span><span>Research Part-time Worker, <a href="https://www.riken.jp/en/research/labs/aip/goalorient_tech/geoinf/index.html" target="_blank">Geoinformatics Team</a>, <a href="https://www.riken.jp/en/research/labs/aip/" target="_blank">RIKEN AIP</a> — Host: <a href="https://naotoyokoya.com/" target="_blank">Prof. Naoto Yokoya</a></span></div>
       <div class="exp-row"><span class="exp-date">2022.11 – 2023.03</span><span>Research Assistant, <a href="https://beyondai.jp/?lang=en" target="_blank">Beyond AI</a>, The University of Tokyo — Host: <a href="https://scholar.google.com/citations?user=GkYIrlIAAAAJ&hl=zh-CN" target="_blank">Prof. Masashi Sugiyama</a></span></div>
-      <div class="exp-row" style="margin-bottom:16px"><span class="exp-date">2021.05 – 2022.05</span><span>Trainee, <a href="https://unosat.org/" target="_blank">United Nations Satellite Centre (UNOSAT)</a> — Host: <a href="https://www.linkedin.com/in/larsbromley/" target="_blank">Mr. Lars Bromley</a>, <a href="https://www.linkedin.com/in/enemni/" target="_blank">Mr. Edoardo Nemni</a></span></div>
+      <div class="exp-row"><span class="exp-date">2021.05 – 2022.05</span><span>Trainee, <a href="https://unosat.org/" target="_blank">United Nations Satellite Centre (UNOSAT)</a> — Host: <a href="https://www.linkedin.com/in/larsbromley/" target="_blank">Mr. Lars Bromley</a>, <a href="https://www.linkedin.com/in/enemni/" target="_blank">Mr. Edoardo Nemni</a></span></div>
       <p>Education</p>
       <div class="exp-row"><span class="exp-date">2022.10 – 2025.09</span><span>Ph.D., <a href="https://www.k.u-tokyo.ac.jp/en/" target="_blank">Graduate School of Frontier Sciences</a>, <a href="https://www.u-tokyo.ac.jp/en/" target="_blank">The University of Tokyo</a> — Supervisor: <a href="https://naotoyokoya.com/" target="_blank">Prof. Naoto Yokoya</a></span></div>
       <div class="exp-row"><span class="exp-date">2019.09 – 2022.06</span><span>M.E., <a href="http://www.lmars.whu.edu.cn/" target="_blank">LIESMARS</a>, <a href="https://www.whu.edu.cn/" target="_blank">Wuhan University</a> — Supervisors: <a href="https://scholar.google.com/citations?user=DbTt_CcAAAAJ&hl=zh-CN" target="_blank">Prof. Chen Wu</a>, <a href="https://scholar.google.com/citations?hl=zh-CN&user=Shy1gnMAAAAJ" target="_blank">Prof. Bo Du</a>, <a href="https://scholar.google.com/citations?user=vzj2hcYAAAAJ&hl=zh-CN" target="_blank">Prof. Liangpei Zhang</a></span></div>
@@ -280,12 +362,12 @@
       <div class="exp-row"><span class="exp-date">2026</span><span>Lead-Organiser, <a href="https://chrx97.com/challenge.html" target="_blank">BRIGHT Challenge: Advancing All-Weather Building Damage Mapping to Instance-Level</a>, CVPR Workshop 2026</span></div>
       <div class="exp-row"><span class="exp-date">2026</span><span>Judge, <a href="https://www.egu.eu/awards-medals/ospp-award/" target="_blank">Outstanding Student and PhD candidate Presentation (OSPP) Contest</a>, EGU General Assembly 2026</span></div>
       <div class="exp-row"><span class="exp-date">2025</span><span>Lead-Organiser, <a href="https://www.grss-ieee.org/technical-committees/image-analysis-and-data-fusion/?tab=data-fusion-contest" target="_blank">IEEE GRSS Data Fusion Contest 2025 &ndash; All-Weather Land-Cover Mapping &amp; Disaster Response</a></span></div>
-      <div class="exp-row" style="margin-bottom:16px"><span class="exp-date">2024</span><span>Co-Organiser, <a href="https://cliffbb.github.io/OEM-Fewshot-Challenge/" target="_blank">OpenEarthMap Land Cover Mapping Few-Shot Challenge</a>, CVPR Workshop 2024</span></div>
+      <div class="exp-row"><span class="exp-date">2024</span><span>Co-Organiser, <a href="https://cliffbb.github.io/OEM-Fewshot-Challenge/" target="_blank">OpenEarthMap Land Cover Mapping Few-Shot Challenge</a>, CVPR Workshop 2024</span></div>
 
       <p>Editorial Activity</p>
       <div class="exp-row"><span class="exp-date">2026</span><span>Session Chair, <em>Synthetic Data for Earth Observation: Bridging the Data Gap to Empower Next-Generation Remote Sensing Applications</em>, IGARSS 2026</span></div>
-      <div class="exp-row" style="margin-bottom:16px"><span class="exp-date">2026 &ndash; now</span><span>Guest Editor, Special Issue on <em>Spatio-temporal Intelligence Foundation Models and Applications for Intelligent Earth Observation</em>, Geo-spatial Information Science (GSIS)</span></div>
-      <div class="exp-row" style="margin-bottom:16px"><span class="exp-date">2024 &ndash; 2026</span><span>Guest Editor, Special Issue on <em>Recent Advances in Deep Learning-based High-Resolution Image Processing and Analysis</em>, Remote Sensing</span></div>
+      <div class="exp-row"><span class="exp-date">2026 &ndash; Now</span><span>Guest Editor, Special Issue on <em>Spatio-temporal Intelligence Foundation Models and Applications for Intelligent Earth Observation</em>, Geo-spatial Information Science (GSIS)</span></div>
+      <div class="exp-row"><span class="exp-date">2024 &ndash; 2026</span><span>Guest Editor, Special Issue on <em>Recent Advances in Deep Learning-based High-Resolution Image Processing and Analysis</em>, Remote Sensing</span></div>
 
       <p>Reviewer</p>
       <ul>
@@ -305,7 +387,7 @@
         <li>IEEE/CVF Conference on Computer Vision and Pattern Recognition (<strong>CVPR</strong>)</li>
         <li>European Conference on Computer Vision (<strong>ECCV</strong>)</li>
         <li>Annual Conference on Neural Information Processing Systems (<strong>NeurIPS</strong>)</li>
-        <li>Other 50+ journals & conferences ... </li>
+        <li>Other 50+ journals &amp; conferences &hellip;</li>
       </ul>
     </div>
   </details>
@@ -320,7 +402,7 @@
         <li>2026 — UTokyo GSFS Dean’s Award for Academic Achievement</li>
         <li>2025 — JSPS Research Fellow’s Special Allowance (Research Incentive Grant)</li>
         <li>2024 — Japan Society for the Promotion of Science (JSPS) DC2 Research Fellowship</li>
-        <li>2023 — Japanese-Swiss Young Researchers' Exchange Programme Special 2023 Exchange Grant</li>
+        <li>2023 — Japanese-Swiss Young Researchers’ Exchange Programme Special 2023 Exchange Grant</li>
         <li>2022 — The University of Tokyo Fellowship (Todai Fellowship)</li>
         <li>2022 — Outstanding Graduate Student, Wuhan University</li>
         <li>2021 — Wang Zhizhuo Innovation Talent Scholarship, Wuhan University</li>
@@ -359,7 +441,7 @@
         <li>KPCA-MNet &mdash; <a href="https://github.com/ChenHongruixuan/KPCAMNet" target="_blank">GitHub</a></li>
         <li>DSMSCN &mdash; <a href="https://github.com/ChenHongruixuan/DSMSCN" target="_blank">GitHub</a></li>
       </ul>
-      <p style="margin-top:12px">Datasets</p>
+      <p>Datasets</p>
       <ul>
         <li>BRIGHT dataset &mdash; <a href="https://github.com/ChenHongruixuan/BRIGHT" target="_blank">Link</a></li>
         <li>OpenMapCD dataset &mdash; <a href="https://github.com/ChenHongruixuan/ObjFormer" target="_blank">Link</a></li>
@@ -373,11 +455,51 @@
     </div>
   </details>
 
+    </div>
+  </section>
+
+
+  <!-- Back to top. This and the scripts above sit before the visitor map on purpose: the map comes from
+       another site, and nothing on this page should have to wait for it. -->
+  <button id="back_top" type="button" aria-label="Back to top" title="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+  <script>
+  (function() {
+    /* Back to top */
+    var btn = document.getElementById('back_top');
+    var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function onScroll() {
+      btn.classList.toggle('is-visible', (window.pageYOffset || document.documentElement.scrollTop) > 400);
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    btn.addEventListener('click', function() {
+      window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
+    });
+    onScroll();
+
+    /* Closed sections are opened for printing, so that a printed copy is complete, and closed again afterwards. */
+    var opened = [];
+    window.addEventListener('beforeprint', function() {
+      opened = Array.prototype.filter.call(document.querySelectorAll('details'), function(d) { return !d.open; });
+      opened.forEach(function(d) { d.open = true; });
+    });
+    window.addEventListener('afterprint', function() {
+      opened.forEach(function(d) { d.open = false; });
+      opened = [];
+    });
+  })();
+  </script>
+
+
+  <!-- The satellites in the margins (remove this line to switch them off).
+       Like the scripts above, it is loaded before the visitor map so that it never waits for it. -->
+  <script src="./Files/passes.js" async></script>
 
   <!-- Visitor Stats -->
-  <section class="section visitor-section">
-    <h2 class="section-title">Visitors</h2>
-    <div class="visitor-wrap">
+  <section class="row visitor-section">
+    <h2 class="row-label">Visitors</h2>
+    <div class="row-body visitor-wrap">
       <p class="visitor-counter">
         <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1px"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
         <span id="busuanzi_value_site_uv">&ndash;</span>&thinsp;unique visitors
@@ -385,6 +507,7 @@
         <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-1px"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
         <span id="busuanzi_value_site_pv">&ndash;</span>&thinsp;total views
       </p>
+      <script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
       <div class="visitor-globe">
         <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=f9f7f3&w=340&t=n&d=X61Bs9DkUNA0ohSuduwRWsFoCbrktntkdMZ6HLItL2E'></script>
       </div>
@@ -393,72 +516,10 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <p>Hongruixuan Chen &nbsp;&middot;&nbsp; The University of Tokyo</p>
+    <p>Hongruixuan Chen &nbsp;&middot;&nbsp; RIKEN AIP</p>
+    <p class="footer-note" id="passes-note" hidden>The satellites on this page: one optical, one radar, imaging the same ground. Pixels that changed between their passes stay lit. <button type="button" id="passes-toggle">Pause</button></p>
   </footer>
 
 </div>
-
-<!-- Back to top -->
-<div id="back_top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
-  <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
-</div>
-
-<script>
-var btn = document.getElementById('back_top');
-window.addEventListener('scroll', function() {
-  if ((document.documentElement.scrollTop || document.body.scrollTop) > 400) {
-    btn.style.display = 'flex';
-  } else {
-    btn.style.display = 'none';
-  }
-});
-</script>
-
-<script async src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-
-<script>
-document.querySelectorAll('.email-protect').forEach(function(el) {
-  var e = el.dataset.u + '@' + el.dataset.d;
-  el.outerHTML = '<a href="mailto:' + e + '">' + e + '</a>';
-});
-</script>
-
-<script>
-(function() {
-  var items = Array.prototype.slice.call(document.querySelectorAll('#news-list .news-item'));
-  var more  = document.getElementById('news-more');
-  if (!items.length || !more) return;
-
-  var STEP = 8;
-  var firstYear = items[0].getAttribute('data-year');
-  var INITIAL = items.filter(function(li) {
-    return li.getAttribute('data-year') === firstYear;
-  }).length;
-  var visible = INITIAL;
-
-  function render() {
-    items.forEach(function(li, idx) {
-      li.style.display = idx < visible ? '' : 'none';
-    });
-    if (visible >= items.length) {
-      more.textContent = 'Show less';
-    } else {
-      more.textContent = 'Show more';
-    }
-  }
-
-  more.addEventListener('click', function() {
-    if (visible >= items.length) {
-      visible = INITIAL;
-    } else {
-      visible += STEP;
-    }
-    render();
-  });
-
-  render();
-})();
-</script>
-
 </body>
 </html>
