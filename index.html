@@ -110,7 +110,7 @@
     <h2 class="row-label">About</h2>
     <div class="row-body prose">
     <p>Hongruixuan Chen is a RIKEN SPDR Fellow at the Geoinformatics Team, RIKEN AIP. He received his Ph.D. from the <a href="http://www.ms.k.u-tokyo.ac.jp/" target="_blank">Machine Learning and Statistical Data Analysis Lab</a> at The University of Tokyo, where he was fortunate to be supervised by <a href="https://naotoyokoya.com/" target="_blank">Prof. Naoto Yokoya</a>. He serves as co-lead of WG-MIA within the <a href="https://www.grss-ieee.org/technical-committees/image-analysis-and-data-fusion/" target="_blank">Image Analysis and Data Fusion Technical Committee (IADF TC)</a>. He was also an academic visitor at the <a href="https://prs.igp.ethz.ch/" target="_blank">Photogrammetry and Remote Sensing Group</a>, ETH Zurich, and a former intern at the <a href="https://unosat.org/" target="_blank">United Nations Satellite Centre (UNOSAT)</a>.</p>
-    <p>His research is about teaching machines to understand a changing Earth from space. He develops learning methods that bring together different kinds of data to tell what is on the ground, what has changed, and what that change means, even when labeled data are scarce. Much of this work is driven by disaster response, where timely, all-weather information matters most, and it reaches the community through open datasets, benchmarks and challenges such as <a href="https://github.com/ChenHongruixuan/BRIGHT" target="_blank">BRIGHT</a>. A newer thread asks whether foundation models and AI agents can take Earth observation beyond making maps, toward trustworthy reasoning about what they show. The <a href="./research.html">research page</a> groups the publications by direction.</p>
+    <p>His research is about teaching machines to understand <strong>a changing Earth</strong> from space. He develops learning methods that bring together <strong>different kinds of data</strong> to tell what is on the ground, what has changed, and what that change means, even when labeled data are scarce. Much of this work is driven by <strong>disaster response</strong>, where timely, all-weather information matters most, and it reaches the community through open datasets, benchmarks and challenges such as <a href="https://github.com/ChenHongruixuan/BRIGHT" target="_blank">BRIGHT</a>. A newer thread asks whether <strong>foundation models and AI agents</strong> can take Earth observation beyond making maps, toward <strong>trustworthy</strong> reasoning about what they show. The <a href="./research.html">research page</a> groups the publications by direction.</p>
     </div>
   </section>
 
@@ -162,8 +162,7 @@
     </ul>
     <button class="news-more" id="news-more" type="button" aria-controls="news-list" aria-expanded="false">Earlier news</button>
     <script>
-    /* Shows the news of the last half year and keeps the rest behind "Earlier news".
-       The half year is counted from the day the page is read, so the list keeps itself short.
+    /* Shows the seven latest news items and keeps the rest behind "Earlier news".
        It runs as soon as the list exists, so the long list is never flashed first. */
     (function() {
       var list  = document.getElementById('news-list');
@@ -171,18 +170,9 @@
       var items = Array.prototype.slice.call(list.querySelectorAll('.news-item'));
       if (!items.length || !more) return;
 
-      var MONTHS = 6;      /* how far back "recent" reaches */
-      var AT_LEAST = 6;    /* never show fewer than this, however quiet the half year was */
+      var SHOWN = 7;       /* how many items the folded list shows; the list is newest first */
 
-      var now = new Date();
-      var oldest = now.getFullYear() * 12 + now.getMonth() - MONTHS;
-      var recent = 0;      /* the list is newest first: count the items at its head that are recent */
-      while (recent < items.length) {
-        var m = /^(\d{4})\.(\d{1,2})/.exec(items[recent].querySelector('.news-date').textContent.replace(/\s/g, ''));
-        if (!m || m[1] * 12 + (m[2] - 1) < oldest) break;
-        recent++;
-      }
-      recent = Math.max(recent, Math.min(AT_LEAST, items.length));
+      var recent = Math.min(SHOWN, items.length);
       if (recent >= items.length) { more.hidden = true; return; }
 
       var open = false;
@@ -239,6 +229,7 @@
           <p class="pub-title"><a href="https://www.sciencedirect.com/science/article/pii/S0924271626000559" target="_blank">Multimodal remote sensing change detection: An image matching perspective</a></p>
           <p class="pub-authors"><strong>H. Chen</strong>, C. Lan, J. Song, D. Ibañez, J. Xia, K. Schindler, N. Yokoya</p>
           <p class="pub-venue">ISPRS Journal of Photogrammetry and Remote Sensing, 2026</p>
+          <div class="pub-badges"><span class="badge">ESI Highly Cited Paper</span></div>
           <div class="pub-links">
             <a class="pub-link" href="https://www.sciencedirect.com/science/article/pii/S0924271626000559" target="_blank">Paper</a>
             <a class="pub-link" href="https://github.com/ChenHongruixuan/BRIGHT" target="_blank">Data</a>
@@ -517,7 +508,7 @@
   <!-- Footer -->
   <footer class="footer">
     <p>Hongruixuan Chen &nbsp;&middot;&nbsp; RIKEN AIP</p>
-    <p class="footer-note" id="passes-note" hidden>The satellites on this page: one optical, one radar, imaging the same ground. Pixels that changed between their passes stay lit. <button type="button" id="passes-toggle">Pause</button></p>
+    <p class="footer-note" id="passes-note" hidden><button type="button" id="passes-toggle">Pause animation</button></p>
   </footer>
 
 </div>

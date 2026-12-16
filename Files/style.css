@@ -650,6 +650,13 @@ summary:focus-visible {
 /* If the map did not load (blocked or offline), do not leave an empty frame behind. */
 .visitor-globe:not(:has(> :not(script))) { display: none; }
 
+/* the few key words of the research paragraph: a little lighter than full bold */
+#about strong { font-weight: 600; }
+/* links in About are told apart by colour alone; the line comes back under the pointer and for the keyboard */
+#about a { text-decoration: none; }
+#about a:hover,
+#about a:focus-visible { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.16em; }
+
 /* =========================================================
    Footer
    ========================================================= */
@@ -670,13 +677,13 @@ summary:focus-visible {
 .footer-note { max-width: 60ch; text-align: right; }
 .footer-note[hidden] { display: none; }
 .footer-note button {
-  margin-left: 4px;
+  margin: 0;
   padding: 0;
   border: 0;
   background: none;
   cursor: pointer;
   font: inherit;
-  font-weight: 600;
+  font-weight: 500;
   color: var(--accent);
 }
 .footer-note button:hover { color: var(--accent-hover); text-decoration: underline; text-underline-offset: 0.16em; }
